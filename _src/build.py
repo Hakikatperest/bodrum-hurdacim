@@ -717,6 +717,17 @@ def anasayfa_ekle(M):
         i = s.find('<section class="section coverage"'); j = s.find("</section>", i)
         k = s.rfind("</div>", i, j)
         s = s[:k] + blok + "\n  " + s[k:]
+    # her bölge sekmesinin kartına kendi sayfasının butonu
+    s = re.sub(r"(?s)<!--MAH:T-->.*?<!--MAH:TSON-->", "", s)
+    ad = {m["slug"]: m["ad"] for m in M}
+    sekme = {"merkez": ("bodrum-mahalleleri/", "Bodrum merkez mahalleleri"), "ortakent": ("ortakent-yahsi-hurdaci/", "Ortakent Hurdacı sayfası")}
+    for tab in re.findall(r'id="tab-([a-z]+)"', s):
+        hedef, yazi = sekme.get(tab, (f"{tab}-hurdaci/", f"{ad.get(tab, tab)} Hurdacı sayfası"))
+        if tab not in sekme and tab not in ad: continue
+        i = s.find(f'id="tab-{tab}"'); j = s.find('<div class="district-keywords">', i); k = s.find("</div>", j) + 6
+        btn = (f'<!--MAH:T--><a href="{hedef}" class="btn btn-primary" style="margin-top:18px">'
+               f'<i class="fas fa-map-marker-alt"></i><span>{e(yazi)} →</span></a><!--MAH:TSON-->')
+        s = s[:k] + btn + s[k:]
     # ek stil (anasayfa inline CSS'inde .ag/.mah-ana yok)
     st = "<!--MAH:CSS--><style>.mah-ana{margin-top:28px;padding:24px;background:#fff;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}.mah-ana h3{font-family:'Poppins',sans-serif;font-size:1.1rem;color:#1e2a33;margin:14px 0 6px}.mah-ana .ag{display:flex;flex-wrap:wrap;gap:8px}.mah-ana .ag a{background:#f5f4f2;border:1px solid #e5e5e5;border-radius:9999px;padding:6px 13px;font-size:.88rem;font-weight:600;color:#1e2a33}.mah-ana .ag a:hover{border-color:#cf5c1a;color:#cf5c1a}</style><!--MAH:CSSSON-->"
     if "<!--MAH:CSS-->" in s: s = re.sub(r"(?s)<!--MAH:CSS-->.*?<!--MAH:CSSSON-->", lambda _: st, s)
