@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bodrumhurdacim.com.tr/sitemap.xml

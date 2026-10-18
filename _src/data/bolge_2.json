@@ -1,0 +1,1206 @@
+[
+ {
+  "ad": "Bitez",
+  "slug": "bitez",
+  "ek": {
+   "de": "Bitez'de",
+   "e": "Bitez'e",
+   "den": "Bitez'den",
+   "in": "Bitez'in"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Bodrum merkezin yaklaşık 8 km batısında, Gümbet ile Ortakent arasında kalan koy mahallesi",
+  "merkeze_km": 8,
+  "lat": 37.0409,
+  "lng": 27.3803,
+  "komsular": [
+   "gumbet",
+   "konacik",
+   "muskebi",
+   "yahsi",
+   "ortakent-yahsi"
+  ],
+  "semtler": [],
+  "karakter": [
+   "koy",
+   "turizm",
+   "tarim",
+   "konut",
+   "villa"
+  ],
+  "tanitim": [
+   "Bitez, Bodrum merkezine yaklaşık 8 km uzaklıkta, Gümbet'ten sonra gelen koyun adını taşıyan mahalledir. 27 Aralık 1996'da belde olmuş, 2012'de 6360 sayılı kanunla yeniden mahalle statüsüne geçmiştir. Mavi bayraklı Bitez plajı, Bodrum ilçesinin en uzun plajı olarak bilinir. Kültür ve Turizm Bakanlığı'nın tanıtımında koy; yarım ay biçimindeki uzun kumsalı, sığ denizi, denize sıfır otelleri ve kıyı boyunca dizili lokantalarıyla anlatılır. 2024 verisine göre nüfusu 11 binin üzerindedir.",
+   "Bitez'i kıyı şeridinden ayıran şey, iç kesimdeki mandalina bahçeleridir. Resmi tanıtımlarda bahçelerin arasındaki taş evler koyun zenginlikleri arasında sayılır. Bodrum Belediye Başkanı'nın aktardığına göre bölgeye ilk mandalina fidanları 1930'larda gelmiş; mandalina, turizm öne çıkana kadar balıkçılık ve süngercilikle birlikte Bodrum'un geçim kaynaklarından biri olmuştur. Coğrafi işaretli Bodrum mandalinası için düzenlenen festival, 2025'te 18. kez Bitez köy içinde yapılmıştır. Kıyıda otel ve lokanta, içeride bahçe ve konut dokusu yan yana yaşar."
+  ],
+  "hurda": [
+   "Bitez'de işimizin iki yüzü var. Kıyı tarafında oteller, pansiyonlar ve sahil lokantaları sezon arasında yenileme yapar; buradan paslanmaz tezgâh, endüstriyel ocak, davlumbaz, soğutucu dolap ve split klima dış üniteleri çıkar. Bu işletmelerle işi akşam ya da kapanış sonrasına göre planlayabiliyoruz. Kurumsal işte faturalı çalışıyor, ödemeyi isteğe göre havale ya da EFT ile yapıyoruz. Klimayı, kombiyi, doğramayı biz söküyoruz; söküm ve nakliye ücretsiz. İş bitince alanı süpürüp temiz teslim ediyoruz, çünkü sezonda müşteriniz ertesi sabah aynı mekânda oturacak. Sezon boyunca biriken küçük hurdayı da unutmayın: kırılan şezlong iskeleti, eski şemsiye direği, değiştirilen dış aydınlatma armatürü. Bunları ayrı ayrı çağırmak yerine sezon sonunda tek seferde bize verirseniz yükleme bir saati geçmez.",
+   "Koyun iç tarafında, mandalina bahçeleri arasındaki evlerde hurda başka türlü çıkar: eski sulama hatları, galvaniz boru, bahçe motoru, paslı tel çit, kullanılmayan bahçe mobilyası ve tadilatta sökülen bakır tesisat. Bitez hurdacı arayan çoğu ev sahibi bize önce WhatsApp'tan fotoğraf ve konum gönderiyor; kilo fiyatını aracı yola çıkarmadan telefonda net söylüyoruz. Yerinde 'karışık çıktı' diyerek fiyat düşürmüyoruz. Tartımı damgalı kantarla gözünüzün önünde yapıyor, isterseniz kantar fişi veriyoruz. Para, hurda araca yüklenmeden önce elden nakit ödenir. Bahçede yıllardır duran hurdanın bir kısmı toprağa gömülmüş ya da ağaç diplerine sıkışmış olabilir; sökmek ve taşımak bize ait, mandalina ağaçlarına zarar vermeden çalışıyoruz."
+  ],
+  "kalemler": [
+   "Otel ve lokanta mutfak paslanmazı",
+   "Split klima ve dış ünite",
+   "Endüstriyel buzdolabı ve soğutucu",
+   "Bahçe sulama borusu ve motoru",
+   "Tadilattan bakır tesisat",
+   "Alüminyum doğrama",
+   "Beyaz eşya"
+  ],
+  "ulasim": "Bitez, Bodrum'dan Turgutreis yönüne giden ana yolun Gümbet'ten sonraki kısmına bağlanır. Aracımız ana yoldan koya ve köy içine iner. Sahil tarafı otel ve lokanta yoğunluğu nedeniyle yazın kalabalıktır; iç kesimde bahçe aralarından geçen dar yollar vardır. Uzak mahalle sayılan adreslerde olduğu gibi Bitez'de de alımı aynı gün içinde yapıyoruz; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Bitez'de pazar perşembe günü kurulur; o gün köy içi yollar daha kalabalık olur. Otel ve lokantalarda yenilemeyi sezon kapandıktan sonraya planlarsanız yükleme hem sizin hem bizim için rahat geçer.",
+  "sss": [
+   {
+    "s": "Bitez'deki otelimizin mutfak yenilemesinden çıkan ekipmanı alır mısınız?",
+    "c": "Evet. Paslanmaz tezgâh, ocak, davlumbaz, soğutucu ve klimaları alıyoruz. Sökümü biz yapıyoruz, ücret almıyoruz. İşi kapanış saatinden sonraya ya da sezon arasına göre planlayabiliyoruz. Kurumsal işlerde faturalı çalışıyor, ödemeyi havale veya EFT ile yapıyoruz. İsterseniz eski cihazları siz yenilerini kurdururken aynı gün sökeriz."
+   },
+   {
+    "s": "Mandalina bahçesindeki eski sulama boruları ve motor için gelir misiniz?",
+    "c": "Geliriz. Galvaniz boru, bahçe motoru ve tel çit gibi kalemleri bahçe girişinden alıyoruz. Miktar azsa ve demir ağırlıklıysa alımı Bitez'deki komşu adreslerle aynı rotaya koyuyoruz. Önce fotoğraf gönderin, fiyatı telefonda netleştirelim. Bakır ve alüminyum içeren motorlarda alt sınır yok."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Bitez, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Bitez,_Bodrum"
+   },
+   {
+    "ad": "Muğla İl Kültür ve Turizm Müdürlüğü, Bodrum tanıtım broşürü",
+    "url": "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf"
+   },
+   {
+    "ad": "Habertürk, Mandalin festivaline yoğun ilgi (21.12.2025)",
+    "url": "https://yerel-haberler.haberturk.com/mugla-haberleri/mandalin-festivaline-yogun-ilgi-115876354"
+   },
+   {
+    "ad": "Bodrum Belediyesi, Bodrum Tanıtım Kitapçığı",
+    "url": "https://bodrum.bel.tr/upload/basili_kaynaklar/Bodrum_Tanitim_Kitapcigi_(TR).pdf"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Ortakent Yahşi",
+  "slug": "ortakent-yahsi",
+  "ek": {
+   "de": "Ortakent Yahşi'de",
+   "e": "Ortakent Yahşi'ye",
+   "den": "Ortakent Yahşi'den",
+   "in": "Ortakent Yahşi'nin"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Bodrum merkezin yaklaşık 12 km batısında, Bitez koyundan sonra gelen Ortakent ve Yahşi yerleşimlerinin ortak adı",
+  "merkeze_km": 12,
+  "lat": 37.033,
+  "lng": 27.35,
+  "komsular": [
+   "muskebi",
+   "yahsi",
+   "bitez",
+   "gurece",
+   "islamhaneleri"
+  ],
+  "semtler": [
+   "Ortakent",
+   "Yahşi"
+  ],
+  "karakter": [
+   "konut",
+   "turizm",
+   "koy",
+   "tarim",
+   "villa",
+   "site"
+  ],
+  "tanitim": [
+   "Ortakent Yahşi, Ortakent ve Yahşi köylerinin 8 Haziran 1996'da birleşerek belde olmasıyla ortaya çıkan addır. Belde 2012'de 6360 sayılı kanunla mahalleye dönüştü. Bodrum Ticaret Odası'nın mahalle nüfus tablosunda Ortakent Yahşi 2017'ye kadar tek mahalle olarak görünür; 2018'den itibaren aynı alan Müskebi ve Yahşi adlı iki ayrı mahalle olarak yer alır. Bugün halk arasında hâlâ bütün bölgeye kısaca Ortakent denir. Ortakent'in eski adı Müskebi, yöredeki söylenişiyle Müsgebi'dir; Cumhuriyet gazetesindeki bir yazıda en eski adının Episkopi olduğu aktarılır.",
+   "Kültür ve Turizm Bakanlığı'nın tanıtımında Ortakent, Bodrum merkeze yaklaşık 12 km uzaklıkta, rüzgâra açık olduğu için sörfe elverişli, mavi bayraklı denizi olan bir koy olarak anlatılır. Yahşi bu yerleşimin deniz kenarındaki kısmıdır. Ortakent mezarlığında 17. ile 19. yüzyıllar arasına ait Osmanlı mezar taşları bulunur. Yerel anlatıma göre Müskebi adı, Bağarası'ndaki misket üzümlerinin kokusundan gelir. Üzüm ve mandalina bahçeleri büyük ölçüde azalmış olsa da bölge hem yerleşik konut hem yazlık ve pansiyon dokusunu birlikte taşır."
+  ],
+  "hurda": [
+   "Ortakent'te bizi en çok yerleşik aileler çağırıyor. Bölge yıl boyu oturulan bir yer olduğu için tadilat hiç bitmiyor: banyo yenilemesinden sökülen bakır boru, eski kombi, kalorifer peteği, değişen alüminyum ya da PVC doğrama, çatı oluğu ve eski beyaz eşya. Kombi ve klimayı biz söküyoruz, söküm ve nakliye için para almıyoruz. Ortakent hurdacı arayanlara ilk söylediğimiz şey şu: kilo fiyatını telefonda net veririz, araç geldiğinde o fiyat değişmez. Söylediğimiz fiyat, ödediğimiz fiyattır. Eski evlerde bahçe duvarına dayanmış paslı sac, kırık el arabası ve yıllardır kullanılmayan soba da sık çıkıyor. Hepsini tek seferde, ayrı ayrı türüne göre tartıp alıyoruz.",
+   "Sahil tarafında, Yahşi'deki pansiyon ve tatil sitelerinde iş sezona göre şekillenir. Sezon açılmadan önce ya da kapandıktan sonra toplu yenileme yapılır; mutfak paslanmazı, buzdolabı, klima, ranza ve şezlong demiri, eski havuz pompası bu dönemde çıkar. Site yönetimleriyle çalışırken faturalı işlem yapıyor, ödemeyi havale ya da EFT ile gönderiyoruz. Tartım her zaman damgalı kantarla ve gözünüzün önünde yapılır; isteyene kantar fişi veririz. İş bitince yükleme yaptığımız alanı süpürüp temiz bırakıyoruz. Ortakent Yahşi hurdacı aramasıyla bize ulaşan sitelerin çoğu artık her sezon sonunda aynı düzeni istiyor: sökülecek listeyi önceden gönderiyorlar, biz de tek seferde gelip işi bitiriyoruz."
+  ],
+  "kalemler": [
+   "Kombi ve kalorifer peteği",
+   "Tadilattan bakır boru",
+   "Alüminyum doğrama",
+   "Site ve pansiyon beyaz eşyası",
+   "Klima",
+   "Havuz pompası ve motor",
+   "Şezlong ve ranza demiri"
+  ],
+  "ulasim": "Bodrum'dan Turgutreis yönüne giden ana yol Ortakent'in içinden geçer; sahile, Yahşi'ye inmek için bu yoldan ayrılan tabelalı sapak kullanılır. Aracımız önce ana yol üzerindeki adreslere, ardından sahil tarafına iner. İç mahallelerde yollar dar ve yer yer yokuşludur. Alımı aynı gün içinde yapıyoruz; yoğun sezonda randevuyla size net saat veriyoruz.",
+  "ipucu": "Ortakent pazarı çarşamba günü kurulur, o gün merkezde park etmek zorlaşır. Büyük bir söküm planlıyorsanız başka bir günü seçmek yüklemeyi kolaylaştırır.",
+  "sss": [
+   {
+    "s": "Ortakent, Yahşi ve Müskebi'nin hepsine geliyor musunuz?",
+    "c": "Evet. Halk arasında Ortakent denen bölgenin bugün resmi olarak iki mahallesi var: iç taraftaki Müskebi ve sahildeki Yahşi. Adresiniz hangisinde olursa olsun aynı aracımız gelir, aynı kurallarla çalışırız: telefonda net fiyat, damgalı kantar, yükleme öncesi nakit."
+   },
+   {
+    "s": "Tatil sitemizin sezon sonu toplu hurdası için fatura kesebilir misiniz?",
+    "c": "Kesebiliriz. Site ve işletmelerle yaptığımız toplu işlerde faturalı çalışıyoruz, ödemeyi havale veya EFT ile yapıyoruz. Malzeme ağırsa vinçli araç getiriyoruz. Sökümü biz yapıyor, yükleme alanını süpürüp temiz teslim ediyoruz. Fiyatı önceden telefonda söylüyoruz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Ortakent Yahşi, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Ortakent_Yah%C5%9Fi,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   },
+   {
+    "ad": "Cumhuriyet, Bodrum'un en ortası: Ortakent (29.08.2021)",
+    "url": "https://www.cumhuriyet.com.tr/haber/bodrumun-en-ortasi-ortakent-1863850"
+   },
+   {
+    "ad": "Muğla İl Kültür ve Turizm Müdürlüğü, Bodrum tanıtım broşürü",
+    "url": "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf"
+   },
+   {
+    "ad": "Turkey Travel Planner, Yahşi",
+    "url": "https://turkeytravelplanner.com/go/Aegean/Bodrum/yahsi/index.html"
+   },
+   {
+    "ad": "Bodrum Belediyesi, Bodrum Tanıtım Kitapçığı",
+    "url": "https://bodrum.bel.tr/upload/basili_kaynaklar/Bodrum_Tanitim_Kitapcigi_(TR).pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Yahşi",
+  "slug": "yahsi",
+  "ek": {
+   "de": "Yahşi'de",
+   "e": "Yahşi'ye",
+   "den": "Yahşi'den",
+   "in": "Yahşi'nin"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Ortakent'in deniz kenarındaki kısmı; Bodrum merkezin yaklaşık 12 km batısındaki sahil mahallesi",
+  "merkeze_km": 12,
+  "lat": null,
+  "lng": null,
+  "komsular": [
+   "muskebi",
+   "ortakent-yahsi",
+   "bitez",
+   "islamhaneleri"
+  ],
+  "semtler": [],
+  "karakter": [
+   "koy",
+   "turizm",
+   "konut",
+   "site"
+  ],
+  "tanitim": [
+   "Yahşi, eskiden ayrı bir köydü. 1996'da Ortakent ile birleşerek Ortakent Yahşi beldesini oluşturdu, 2012'de belde mahalleye dönüştü. Bodrum Ticaret Odası'nın nüfus tablosunda Yahşi, 2018'den itibaren yeniden ayrı bir mahalle olarak görünür; 2024 nüfusu 3.138'dir. Seyahat rehberleri Yahşi'yi Ortakent'in deniz kenarındaki uzantısı olarak tarif eder. Araçla gelenler Bodrum'dan Ortakent'e giden yolda Yahşi tabelalarını izleyerek sahile iner. Bugünkü Yahşi Mahallesi, bu sahil kesimini kapsar.",
+   "Yahşi'nin kıyısı, Kültür ve Turizm Bakanlığı tanıtımında Ortakent koyu olarak anılan sahildir: rüzgâra açık, sörfe elverişli ve mavi bayraklı bir deniz. Plajların arka tarafında basit pansiyonlardan küçük tatil otellerine kadar farklı konaklama yerleri bulunur. Yaz aylarında nüfus belirgin biçimde artar, kış aylarında ise mahalle daha çok yerleşik ailelerin yaşadığı sakin bir sahil yerleşimine döner. Bu iki mevsimli yapı, mahallede çıkan hurdanın türünü de belirler."
+  ],
+  "hurda": [
+   "Yahşi'de çağrıların büyük kısmı sezonun iki ucuna yığılır. Pansiyon, apart ve küçük otel işletmecileri sezon öncesi eskiyen klimayı, buzdolabını, çamaşır makinesini, termosifonu ve güneş enerjisi tankını değiştirir. Sahil lokantalarından paslanmaz tezgâh ve soğutucu çıkar. Bu dönemde Yahşi hurdacı arayan işletmelere randevuyla net saat veriyoruz, çünkü sezon öncesi herkes aynı haftalarda hazırlanıyor. Klima ve termosifon sökümünü biz yapıyoruz, ücret almıyoruz. İşletmelerle faturalı çalışıyoruz. Lokantaların teşhir dolabı, buz makinesi ve fritöz gibi cihazlarını da ayrı ayrı türüne göre tartıp alıyoruz; paslanmaz ile karışık demiri aynı fiyattan hesaplamıyoruz.",
+   "Kışın Yahşi'de kalan ailelerin hurdası daha küçük ama düzenli olur: deniz havasından paslanmış balkon korkuluğu, bahçe kapısı, eski şezlong ve masa demiri, sökülen tente iskeleti, tadilattan kalan kablo ve bakır. Bakır, alüminyum ve kabloda alt sınırımız yok; birkaç kiloluk kabloya da geliriz. Demir ve karışık hurdada genelde 100 kilonun üzerini arıyoruz; daha az ise sizi Yahşi'deki ya da Ortakent'teki başka adreslerle aynı rotaya alıyoruz. Para, hurda araca yüklenmeden önce elden verilir. Bahar başında yazlığını açan ev sahiplerinin bir kısmı Yahşi'de değil; onlar için de fotoğraf ve konumla işi uzaktan planlıyoruz."
+  ],
+  "kalemler": [
+   "Pansiyon ve apart klimaları",
+   "Termosifon ve güneş enerjisi tankı",
+   "Lokanta paslanmazı",
+   "Paslı balkon korkuluğu ve bahçe kapısı",
+   "Tente ve şezlong demiri",
+   "Kablo ve bakır"
+  ],
+  "ulasim": "Aracımız Bodrum'dan Turgutreis yönüne giden ana yoldan Ortakent'te ayrılan Yahşi sapağıyla sahile iner. Sahile paralel yollar yazın yoğun olur; pansiyon aralarındaki sokaklar dardır ve büyük araç her kapıya giremeyebilir. Bu durumda yüklemeyi en yakın uygun noktadan yapıyoruz. Alım aynı gün içinde yapılır, yoğun sezonda randevuyla saat netleşir.",
+  "ipucu": "Pansiyonunuzu sezon için hazırlıyorsanız, değişecek cihazların listesini ve fotoğraflarını bir hafta önceden gönderin; aynı gün hem sökümü hem yüklemeyi bitirelim.",
+  "sss": [
+   {
+    "s": "Yahşi'deki pansiyonumuzdan sadece birkaç klima ve termosifon çıkacak, gelir misiniz?",
+    "c": "Geliriz. Klimadaki bakır ve alüminyum nedeniyle küçük miktar bizim için sorun değil. Sökümü biz yapıyoruz ve ücret almıyoruz. Fotoğrafları WhatsApp'tan gönderirseniz fiyatı telefonda net söyleriz; araç geldiğinde o fiyat değişmez. Ödeme yüklemeden önce elden nakit."
+   },
+   {
+    "s": "Sahile yakın dar sokaktayız, araç girebilir mi?",
+    "c": "Sokak dar ise aracı en yakın uygun noktaya bırakıp malzemeyi oraya taşıyoruz. Bunun için sizden ayrıca ücret istemiyoruz. Ağır parça varsa önceden söyleyin, ona göre araç ve ekip planlayalım. Ödeme yüklemeden önce elden yapılır."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Yahşi, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Yah%C5%9Fi,_Bodrum"
+   },
+   {
+    "ad": "Vikipedi, Ortakent Yahşi, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Ortakent_Yah%C5%9Fi,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   },
+   {
+    "ad": "Turkey Travel Planner, Yahşi",
+    "url": "https://turkeytravelplanner.com/go/Aegean/Bodrum/yahsi/index.html"
+   },
+   {
+    "ad": "Muğla İl Kültür ve Turizm Müdürlüğü, Bodrum tanıtım broşürü",
+    "url": "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Müskebi",
+  "slug": "muskebi",
+  "ek": {
+   "de": "Müskebi'de",
+   "e": "Müskebi'ye",
+   "den": "Müskebi'den",
+   "in": "Müskebi'nin"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Ortakent'in iç kesimdeki tarihî çekirdeği; Bodrum merkezin yaklaşık 12 km batısında, Bodrum-Turgutreis yolu üzerinde",
+  "merkeze_km": 12,
+  "lat": 37.033,
+  "lng": 27.35,
+  "komsular": [
+   "yahsi",
+   "ortakent-yahsi",
+   "bitez",
+   "gurece"
+  ],
+  "semtler": [
+   "Ortakent"
+  ],
+  "karakter": [
+   "konut",
+   "tarim",
+   "villa",
+   "site"
+  ],
+  "tanitim": [
+   "Müskebi, Ortakent'in eski adını taşıyan mahalledir; yörede Müsgebi diye söylenir. Ortakent ile Yahşi 1996'da birleşerek belde olmuş, 2012'de mahalleye dönmüştür. Bodrum Ticaret Odası'nın nüfus tablosunda 2018'den itibaren Ortakent Yahşi yerine Müskebi ve Yahşi ayrı mahalleler olarak yer alır. Müskebi, 2024'te 9.178 kişiyle bu ikilinin büyük olanıdır. 1945 tarihli kayıtlarda Müsgebi bir bucak merkezi olarak geçer; Karabağ, Peksimet, Akçaalan gibi köyler bu bucağın sınırları içindeydi.",
+   "Yerel anlatıma göre Müskebi adı, Kanuni Sultan Süleyman'ın 1523'te bölgeye geldiğinde Bağarası'ndaki misket üzümlerinin kokusunu beğenmesinden gelir. Üzüm ve mandalina bahçeleri büyük ölçüde azalsa da yol kenarındaki mandalina tabelaları hâlâ durur. Ortakent mezarlığında 17. ile 19. yüzyıllara ait Osmanlı mezar taşları bulunur ve bunlar üzerine akademik çalışma yapılmıştır. Bugün Müskebi, eski köy dokusunun çevresinde büyüyen konutlar ve sitelerle yarımadanın orta kesimindeki en kalabalık yerleşimlerden biridir."
+  ],
+  "hurda": [
+   "Müskebi'de eski köy evleriyle yeni siteler yan yana durduğu için hurda da iki kuşaktan çıkar. Eski evlerde çatı yenilemesinden sökülen oluk ve sac, eski demir pencere parmaklığı, tarihi geçmiş termosifon, yıllarca bahçede bekleyen pulluk ve el arabası gibi tarım aletleri çıkar. Yeni sitelerde ise kombi değişimi, klima yenilemesi ve PVC ya da alüminyum doğrama değişimi yaygındır. Müskebi hurdacı olarak her iki türe de aynı şekilde yaklaşıyoruz: önce fotoğraf, sonra telefonda net fiyat, sonra damgalı kantar. Kilo fiyatını yükleme sırasında değiştirmiyoruz. Eski bir evin bodrumunda ya da ahırında yıllardır biriken karışık hurdayı da ayıklamadan alıyor, türlerine ayırma işini kendimiz yapıyoruz.",
+   "Bahçe arazisi olan ailelerden ayrıca sulama hattı, eski su motoru, depo tankı ve tel örgü gelir. Bunların bir kısmı yarı toprağa gömülü olur; sökmek ve taşımak bize ait, ücret istemiyoruz. Çalıştığımız alanı süpürüp temiz bırakıyoruz. Ağır bir tank ya da makine varsa vinçli araçla geliyoruz. Ödemede kuralımız değişmez: para, hurda araca yüklenmeden önce elden nakit verilir. Kantar fişi isteyene kantar fişi veriyoruz. Yeni sitelerde ise ortak alan yenilemesi için site yönetimiyle faturalı çalışıyor, ödemeyi havale ya da EFT ile yapıyoruz."
+  ],
+  "kalemler": [
+   "Kombi ve termosifon",
+   "Çatı oluğu ve sac",
+   "Demir pencere parmaklığı",
+   "Eski tarım aletleri",
+   "Su motoru ve depo tankı",
+   "Alüminyum ve PVC doğrama",
+   "Tel örgü"
+  ],
+  "ulasim": "Müskebi, Bodrum'dan Turgutreis yönüne giden ana yolun Ortakent'ten geçen kısmına yayılır. Aracımız ana yoldan iç mahallelere girer; eski köy çekirdeğinde sokaklar dar ve yer yer yokuşludur, site yolları ise daha geniştir. Alımı aynı gün içinde yapıyoruz; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Eski köy evlerinin dar sokaklarında araç kapıya kadar giremeyebilir. Adres konumunu WhatsApp'tan paylaşırsanız uygun aracı baştan seçeriz.",
+  "sss": [
+   {
+    "s": "Müskebi ile Ortakent aynı yer mi?",
+    "c": "Ortakent'in eski adı Müskebi'dir ve bugün Ortakent'in iç kesimi resmi olarak Müskebi Mahallesi'dir. Sahil tarafı Yahşi Mahallesi'dir. Hangi adres yazarsa yazsın aynı şekilde geliyoruz. Müskebi, Yahşi ve Bitez adreslerini aynı rotada çalışıyoruz; az miktardaki demiri komşu adreslerle birleştirebiliyoruz."
+   },
+   {
+    "s": "Bahçede yarı gömülü eski su tankı ve borular var, sökmek bize mi düşer?",
+    "c": "Hayır. Söküm ve taşıma bizim işimiz, bunun için ücret almıyoruz. Tank büyükse vinçli araçla geliyoruz. Önce birkaç fotoğraf gönderin, kilo fiyatını telefonda net söyleyelim. Ödeme yüklemeden önce elden nakit yapılır."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Müskebi, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/M%C3%BCskebi,_Bodrum"
+   },
+   {
+    "ad": "Vikipedi, Ortakent Yahşi, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Ortakent_Yah%C5%9Fi,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   },
+   {
+    "ad": "Cumhuriyet, Bodrum'un en ortası: Ortakent (29.08.2021)",
+    "url": "https://www.cumhuriyet.com.tr/haber/bodrumun-en-ortasi-ortakent-1863850"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Akyarlar",
+  "slug": "akyarlar",
+  "ek": {
+   "de": "Akyarlar'da",
+   "e": "Akyarlar'a",
+   "den": "Akyarlar'dan",
+   "in": "Akyarlar'ın"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Bodrum Yarımadası'nın güneybatı ucunda, Bodrum merkeze yaklaşık 21 km, Turgutreis'e yaklaşık 8 km uzaklıkta",
+  "merkeze_km": 21,
+  "lat": 36.968,
+  "lng": 27.291,
+  "komsular": [
+   "kemer",
+   "turgutreis",
+   "karabag",
+   "akcaalan",
+   "islamhaneleri"
+  ],
+  "semtler": [
+   "Kefaluka",
+   "Aspat",
+   "Mandıra",
+   "Karaincir"
+  ],
+  "karakter": [
+   "koy",
+   "turizm",
+   "villa",
+   "konut"
+  ],
+  "tanitim": [
+   "Akyarlar, 1 Mart 1946'da Karabağ köyüne bağlı Mandıra, Aspat, Kemer ve Kefaluka mahallelerinin birleşmesiyle bağımsız bir köy olarak kuruldu. Bodrum merkezine yaklaşık 21 km, Turgutreis'e yaklaşık 8 km uzaklıktadır. Bakanlık tanıtımına göre Akyarlar (Kefaluka) Koyu yarımadanın en güney ucu ve yaklaşık 3 millik mesafeyle İstanköy'e (Kos) en yakın noktasıdır. Nüfusu 1990'da 1.662 iken 2024'te 5.679'a çıkmıştır. Mahalle yakınlarında Akyarlar Yanardağı bulunur.",
+   "Akyarlar'ın kıyısı rüzgâr aldığı için sörfçülerin, sığ denizi nedeniyle de çocuklu ailelerin tercih ettiği bir koydur. 1931'de Fransızlar tarafından yapılan Hüseyin Burnu Feneri, kum hamamı ve balıkçı lokantaları koyun bilinen yerlerindendir. Aspat Koyu'na bakan konik tepedeki Aspat Kalesi, Leleg döneminden Orta Çağ'a uzanan bir yerleşimin izlerini taşır; Termera antik kentinin kalıntıları ise Mandıra'nın yanındaki Asarlık Tepe'dedir. İnce kumlu, yaklaşık 500 metrelik sahiliyle Karaincir de bu kıyı şeridindedir."
+  ],
+  "hurda": [
+   "Akyarlar'da hurdanın çoğu yazlık evlerden çıkar. Kışın kapalı kalan evler bahar başında açıldığında tuzlu havadan paslanmış korkuluk, bahçe kapısı ve dış ünite kasaları, çalışmayan klima, termosifon, güneş enerjisi tankı ve buzdolabı ortaya çıkar. Sezon kapanışında da benzer bir birikim olur. Akyarlar hurdacı arayan ev sahipleri genelde şehir dışında oturduğu için çoğu işi WhatsApp üzerinden fotoğraf ve konumla planlıyoruz. Fiyatı telefonda net söylüyoruz; yerinde fiyat kırmıyoruz. Evde biri bulunursa tartımı onun önünde damgalı kantarla yapıyor, isteyene kantar fişini iletiyoruz. Uzun süre kapalı kalan evlerde eski cihazların sökümünü de biz yapıyoruz, ücret almıyoruz.",
+   "Sörf okulları, plaj işletmeleri ve balıkçı lokantaları da ayrı bir kalem: alüminyum direk ve bom, paslanmaz bağlantı parçaları, eski tekne motoru, zincir, mutfak paslanmazı ve soğutucu. Bu işletmelerle faturalı çalışıyor, ödemeyi havale ya da EFT ile yapabiliyoruz. Akyarlar uzak mahallelerimizden; az miktardaki demir ve karışık hurdayı Akyarlar ve Kemer'deki komşu adreslerle aynı rotada birleştiriyoruz. Bakır, alüminyum ve kabloda ise alt sınır yok. Ödeme, yüklemeden önce elden nakit yapılır. Lokantaların sezon sonu mutfak yenilemesinde paslanmazı, bakırı ve alüminyumu ayrı ayrı tartıyoruz. Ağır motor için vinçli araç getiriyoruz."
+  ],
+  "kalemler": [
+   "Yazlık ev beyaz eşyası",
+   "Klima ve güneş enerjisi tankı",
+   "Paslı korkuluk ve bahçe kapısı",
+   "Sörf ekipmanından alüminyum",
+   "Tekne motoru ve paslanmaz aksam",
+   "Lokanta mutfak paslanmazı",
+   "Zincir ve çapa"
+  ],
+  "ulasim": "Akyarlar'a Bodrum-Turgutreis yolundan yarımadanın güney kıyısına inen yolla ulaşılır; bu kıyıda Bağla, Aspat ve Karaincir koyları sıralanır. Köy içi ve sahil sokakları dardır, yazlık sitelerin yolları ise genelde aracın girmesine uygundur. Uzak mahalle olduğu için alımı aynı gün içinde, rota planlamasıyla yapıyoruz; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Akyarlar pazarı perşembe günü kurulur. Yazlığınızı sezon sonunda kapatırken hurdayı tek noktada toplarsanız yüklemeyi kısa sürede bitiririz.",
+  "sss": [
+   {
+    "s": "Akyarlar'daki yazlığımızda değiliz, uzaktan hurdayı satabilir miyiz?",
+    "c": "Satabilirsiniz. Fotoğraf ve konumu WhatsApp'tan gönderin, fiyatı telefonda netleştirelim. Evde bir komşunuz ya da bekçiniz bulunursa tartımı onun önünde damgalı kantarla yaparız, isterseniz kantar fişini size iletiriz. Ödeme yüklemeden önce elden nakit yapılır."
+   },
+   {
+    "s": "Karaincir ve Aspat tarafına da geliyor musunuz?",
+    "c": "Geliyoruz. Aspat, Karaincir, Kefaluka ve Mandıra adreslerini Akyarlar rotasıyla birlikte planlıyoruz. Demir ağırlıklı ve az miktarda hurdayı yakın adreslerle birleştirerek aynı gün alıyoruz. Bakır, alüminyum ve kabloda alt sınır yok."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Akyarlar, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Akyarlar,_Bodrum"
+   },
+   {
+    "ad": "Muğla İl Kültür ve Turizm Müdürlüğü, Bodrum tanıtım broşürü",
+    "url": "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   },
+   {
+    "ad": "Bodrum Belediyesi, Bodrum Tanıtım Kitapçığı",
+    "url": "https://bodrum.bel.tr/upload/basili_kaynaklar/Bodrum_Tanitim_Kitapcigi_(TR).pdf"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Turgutreis",
+  "slug": "turgutreis",
+  "ek": {
+   "de": "Turgutreis'te",
+   "e": "Turgutreis'e",
+   "den": "Turgutreis'ten",
+   "in": "Turgutreis'in"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Bodrum Yarımadası'nın en batısında, Bodrum merkeze yaklaşık 18 km uzaklıktaki marina ve sahil mahallesi",
+  "merkeze_km": 18,
+  "lat": 37.0068,
+  "lng": 27.2574,
+  "komsular": [
+   "akcaalan",
+   "karabag",
+   "peksimet",
+   "derekoy",
+   "akyarlar",
+   "islamhaneleri"
+  ],
+  "semtler": [],
+  "karakter": [
+   "marina",
+   "turizm",
+   "konut",
+   "site"
+  ],
+  "tanitim": [
+   "Turgutreis'in eski adı Karatoprak'tır. Karabağ ve Akçaalan köyleri 1952'de birleştirilip Karatoprak adıyla bucak yapıldı, 1968'de belediye kuruldu ve 1972'de yerleşim, Karabağ'da doğduğu kabul edilen Osmanlı denizcisi Turgut Reis'in adını aldı. Belediye 2014'te kapandı. Bodrum Ticaret Odası'nın tablosunda Turgutreis 2015'te 23 binin üzerinde nüfusla görünürken 2016'dan itibaren Akçaalan, Karabağ ve Bahçelievler ayrı mahalleler olarak listelenir; bugünkü Turgutreis Mahallesi'nin 2024 nüfusu 6.251'dir.",
+   "Turgutreis, 1960'ların sonuna kadar balıkçılık ve tarıma dayalı kapalı bir ekonomiye sahipti; 1970'lerden itibaren turizm başlıca gelir kaynağı oldu. 15 Nisan 2003'te yat kabulüne başlayan D-Marin Turgutreis, karada 100 bin, denizde 110 bin metrekarelik alanı ve yaklaşık 650 yat kapasitesiyle aynı zamanda bir gümrük kapısı barındırır. Bakanlık tanıtımında yaklaşık 2,5 km'lik kumsalı, otelleri ve marinanın yanındaki Şevket Sabancı Parkı öne çıkar. Batı rüzgârlarına açık kıyısı gün batımı manzarasıyla bilinir."
+  ],
+  "hurda": [
+   "Turgutreis'te marinanın çevresi bizim için ayrı bir iş kolu. Tekne bakım ve teknik servis işletmelerinden paslanmaz korkuluk ve bağlantı parçası, pirinç vana ve armatür, alüminyum direk, eski tekne motoru, zincir ve akü çıkar. Bu kalemleri türüne göre ayırıp ayrı tartıyoruz; paslanmazı karışık demir fiyatından almıyoruz. İşletmelerle faturalı çalışıyor, ödemeyi isteyene havale ya da EFT ile yapıyoruz. Ağır motor ya da gövde parçası varsa vinçli araç getiriyoruz. Türlerine ayrılmamış karışık tekne hurdasını da alıyoruz; ayıklamayı yerinde biz yapıyor, her türü ayrı tartıyoruz.",
+   "Kumsal boyunca dizilen otel ve pansiyonlarla yıl boyu oturulan apartman ve sitelerden de düzenli hurda geliyor: klima, beyaz eşya, kombi, alüminyum doğrama, asansör ve hidrofor yenilemesinden çıkan motor ve kablo. Turgutreis hurdacı olarak çalışma şeklimiz basit: kilo fiyatını telefonda söylüyoruz, damgalı kantarla gözünüzün önünde tartıyoruz, parayı hurda araca yüklenmeden önce elden veriyoruz. Söküm ve nakliye ücretsiz; iş bitince alanı süpürüp temiz teslim ediyoruz. Çarşıdaki dükkân ve ofislerin tadilatlarında çıkan vitrin alüminyumu, kepenk ve tabela demiri de bizim için aynı gün alınabilecek işler."
+  ],
+  "kalemler": [
+   "Tekne paslanmaz aksamı",
+   "Pirinç vana ve armatür",
+   "Tekne motoru ve akü",
+   "Alüminyum direk ve profil",
+   "Otel klimaları",
+   "Asansör ve hidrofor motoru",
+   "Kablo",
+   "Beyaz eşya"
+  ],
+  "ulasim": "Aracımız Bodrum'dan Bodrum-Turgutreis yoluyla gelir. Marina, sahil şeridi ve çarşı çevresinde yaz aylarında trafik ve park sıkışıklığı olur; site ve apartman bölgelerinde yollar daha rahattır. Alımı aynı gün içinde yapıyoruz; yoğun sezonda randevuyla net saat veriyoruz. Tekne bakım alanlarındaki işlerde girişi işletmeyle önceden konuşuyoruz.",
+  "ipucu": "Turgutreis pazarı cumartesi günü kurulur ve merkezdeki trafik o gün yoğunlaşır. Marina çevresindeki işlerde tekne kızağa çekildiği günü bize önceden haber verirseniz sökülen parçaları bekletmeden alırız.",
+  "sss": [
+   {
+    "s": "Teknemizden sökülen paslanmaz ve pirinç parçaları ayrı fiyattan alıyor musunuz?",
+    "c": "Evet. Paslanmazı, pirinci, alüminyumu ve bakırı ayrı ayrı tartıyor, her birine kendi fiyatını uyguluyoruz. Fiyatı önceden telefonda söylüyoruz, yerinde değiştirmiyoruz. Faturalı işlem ve havale ile ödeme de mümkün. Ağır motor ve gövde parçası için vinçli araç getiriyoruz."
+   },
+   {
+    "s": "Apartmanımızın eski hidrofor ve asansör motorunu alır mısınız?",
+    "c": "Alırız. Bu motorlar bakır sargılı olduğu için ayrı değerlendirilir. Sökümü ücretsiz yapıyoruz; ağırsa vinçli araç getiriyoruz. Yönetimle çalışırken fatura kesiyor, ödemeyi havale veya EFT ile yapabiliyoruz. İsteyene kantar fişi veriyoruz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Turgutreis",
+    "url": "https://tr.wikipedia.org/wiki/Turgutreis"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   },
+   {
+    "ad": "Muğla İl Kültür ve Turizm Müdürlüğü, Bodrum tanıtım broşürü",
+    "url": "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   },
+   {
+    "ad": "Bodrum Belediyesi, Bodrum Tanıtım Kitapçığı",
+    "url": "https://bodrum.bel.tr/upload/basili_kaynaklar/Bodrum_Tanitim_Kitapcigi_(TR).pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Akçaalan",
+  "slug": "akcaalan",
+  "ek": {
+   "de": "Akçaalan'da",
+   "e": "Akçaalan'a",
+   "den": "Akçaalan'dan",
+   "in": "Akçaalan'ın"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Turgutreis'in hemen doğusunda, sahilden içeride kalan eski köy yerleşimi; Bodrum merkezine kuş uçuşu yaklaşık 14 km",
+  "merkeze_km": 14,
+  "lat": 37.0139,
+  "lng": 27.2772,
+  "komsular": [
+   "turgutreis",
+   "karabag",
+   "derekoy",
+   "islamhaneleri",
+   "akyarlar"
+  ],
+  "semtler": [],
+  "karakter": [
+   "konut",
+   "site",
+   "tarim"
+  ],
+  "tanitim": [
+   "Akçaalan, bugünkü Turgutreis'in ilk yerleşimlerinden biridir. 1891 tarihli Aydın Vilayeti salnamesinde Akçaalan-ı Kebir ve Akçaalan-ı Sagir adıyla iki köy olarak geçer. 1952'de Karabağ ile birleştirilerek Karatoprak bucağını oluşturdu; bu bucak daha sonra Turgutreis beldesine dönüştü. Bodrum Ticaret Odası'nın tablosunda Akçaalan 2016'dan itibaren ayrı mahalle olarak yer alır. 2024 nüfusu 9.408'dir; bu rakamla Turgutreis Mahallesi'nden de kalabalıktır. 1891'de bu iki köyün nüfusu Karabağ ile birlikte toplam 1.057 kişiydi.",
+   "Akademik bir çalışmaya göre Karabağ ve Akçaalan köyleri sahilden yaklaşık 2 km içeride, kıyı düzlüğünü çevreleyen tepelik alanda kurulmuş, yaklaşık 500 yıllık yerleşimlerdir. Bu yer seçiminin nedenleri arasında korsan baskınlarından korunma ve verimli tarım alanlarını koruma isteği sayılır; halkın geçimi uzun süre hayvancılık, zeytincilik ve incire dayanmıştır. Bugün Akçaalan, Turgutreis'in büyüyen konut bölgesinin önemli bir bölümünü oluşturur. Çarşamba günleri Akçaalan pazarı kurulur."
+  ],
+  "hurda": [
+   "Akçaalan'ın son yıllarda hızla büyümesi, burada çıkan hurdayı da belirliyor. Yeni sitelerde ilk kurulan cihazlar artık değişim yaşına geldi: kombi, klima, termosifon, çamaşır ve bulaşık makinesi. Eski köy evlerinde ise tadilatta galvaniz ve bakır tesisat, demir kapı ve parmaklık, eski soba ve kazan sökülüyor. Akçaalan hurdacı arayanlara söylediğimiz şey değişmiyor: fotoğraf ve konumu gönderin, kilo fiyatını aracı göndermeden telefonda net söyleyelim. Yerinde 'bu karışık çıktı' deyip pazarlık açmıyoruz. Söküm ve nakliye ücretsiz; kombiyi, klimayı ve doğramayı biz söküyoruz. İşimiz bitince yükleme yaptığımız kapı önünü ya da bahçeyi süpürüp temiz bırakıyoruz.",
+   "Site yönetimleriyle de çalışıyoruz. Ortak alan yenilemesinde çıkan hidrofor, pompa, aydınlatma direği, eski çit ve kablo için faturalı işlem yapıyor, ödemeyi havale veya EFT ile gönderiyoruz. İnşaatı devam eden parsellerde şantiyeye konteyner bırakıp dolunca alıyoruz; inşaat demiri firesi, kalıp bağlantıları ve kablo artığı bu konteynerde toplanır. Tartım her seferinde damgalı kantarla yapılır, kantar fişi verilir. Bireysel adreslerde ödeme yüklemeden önce elden nakit. Az miktardaki demir ve karışık hurdayı Turgutreis ve Karabağ'daki komşu adreslerle aynı rotada birleştiriyoruz. Ağır parçalar için vinçli araç getiriyoruz."
+  ],
+  "kalemler": [
+   "Kombi ve termosifon",
+   "Klima",
+   "Galvaniz ve bakır tesisat",
+   "Eski soba ve kazan",
+   "Şantiye inşaat demiri firesi",
+   "Hidrofor ve pompa",
+   "Kablo"
+  ],
+  "ulasim": "Akçaalan'a Bodrum-Turgutreis yolundan Turgutreis girişine yaklaşırken ulaşılır. Aracımız ana yoldan tepelik alana yayılan konut sokaklarına girer; eski köy çekirdeğinde yollar dar ve eğimlidir, yeni site bölgelerinde ise daha geniştir. Alımı aynı gün içinde yapıyoruz; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Akçaalan pazarı çarşamba günü kurulur. Eğimli sokaktaysanız ağır cihazları kapı önüne değil, aracın yanaşabileceği düz bir noktaya yakın bırakmanız yüklemeyi hızlandırır; taşımayı yine biz yaparız.",
+  "sss": [
+   {
+    "s": "Akçaalan'da Turgutreis'e gelen araç mı geliyor?",
+    "c": "Evet. Akçaalan, Turgutreis ve Karabağ'ı aynı rota içinde çalışıyoruz. Bu sayede az miktardaki demir ve karışık hurdayı komşu adreslerle birleştirip aynı gün alabiliyoruz. Bakır, alüminyum ve kabloda alt sınır yok."
+   },
+   {
+    "s": "Evimizin yanındaki inşaat için konteyner bırakabilir misiniz?",
+    "c": "Bırakabiliriz. Şantiyeye konteyner koyup dolduğunda alıyor, periyodik toplama yapıyoruz. Her alımda damgalı kantarla tartım yapılır, kantar fişi verilir. Firmalarla faturalı çalışıyoruz. Firmalarla faturalı çalışıyoruz, ödeme havale veya EFT ile yapılabilir."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Akçaalan, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Ak%C3%A7aalan,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   },
+   {
+    "ad": "Bodrum Belediyesi, Bodrum Tanıtım Kitapçığı",
+    "url": "https://bodrum.bel.tr/upload/basili_kaynaklar/Bodrum_Tanitim_Kitapcigi_(TR).pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Peksimet",
+  "slug": "peksimet",
+  "ek": {
+   "de": "Peksimet'te",
+   "e": "Peksimet'e",
+   "den": "Peksimet'ten",
+   "in": "Peksimet'in"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Turgutreis'in kuzeyinde, Gümüşlük yönünde; Kadıkalesi sahilini de içine alan mahalle. Bodrum merkezine kuş uçuşu yaklaşık 16 km",
+  "merkeze_km": 16,
+  "lat": null,
+  "lng": null,
+  "komsular": [
+   "turgutreis",
+   "gumusluk",
+   "derekoy",
+   "akcaalan"
+  ],
+  "semtler": [
+   "Kadıkalesi"
+  ],
+  "karakter": [
+   "koy",
+   "konut",
+   "villa",
+   "turizm"
+  ],
+  "tanitim": [
+   "Peksimet, Turgutreis'in kuzeyindeki köydür; akademik bir çalışmada Turgutreis arazisinin kuzeyden Peksimet, kuzeydoğudan Dereköy ile çevrili olduğu yazılır. Osmanlı kayıtlarında Peksimet, Farilya ve Dirmil ile birlikte Bodrum kazasına bağlı köyler arasında geçer; 1945'te ise Müsgebi bucağının sınırları içindedir. Nüfusu 2014'te 1.927 iken 2024'te 2.813'e çıkmıştır. Mahallenin kıyıdaki en bilinen kesimi Kadıkalesi'dir. Mahallenin adı, yarımadanın denizcilik geçmişinde önemli bir yer tutan gemici peksimetini çağrıştırır; Bodrum Belediyesi'nin tanıtımında Bodrum gemici peksimeti yöresel lezzetler arasında anılır.",
+   "Kadıkalesi'nin temelleri Helenistik döneme uzanır; Bakanlık tanıtımına göre adını Osmanlı döneminde kalede yaşayan bir kadıdan aldığı söylenir. Kültür envanterinde 19. yüzyıla tarihlenen Rum Ortodoks kilisesi Peksimet Kilisesi ya da Kadıkalesi Kilisesi adlarıyla kayıtlıdır. Leleglerin sekiz kentinden Eski Myndos'un, Kadıkalesi'nden yaklaşık 1 km içerideki Bozdağ'da olduğu belirtilir. Belediyenin düzenlediği tarih yürüyüşlerinde kilise, kale surları ve halk plajı çevresindeki Osmanlı dönemi çeşmeleri gezilmiştir. Bölge bugün yazlık ve villa yapılaşmasıyla Turgutreis'in kuzeyindeki sahil yerleşimlerinden biridir."
+  ],
+  "hurda": [
+   "Peksimet'te, özellikle Kadıkalesi tarafında, yazlık ve villa tipi konutlar ağırlıkta. Bu evlerde hurda genelde sezon hazırlığında birikiyor: havuz pompası ve filtre kazanı, eski klima, termosifon, güneş enerjisi tankı, deniz havasından paslanan bahçe mobilyası, pergola ve korkuluk demiri. Peksimet hurdacı arayan ev sahipleri çoğu zaman bölgede değil; fotoğraf ve konumu WhatsApp'tan alıp fiyatı telefonda net söylüyoruz. Evde biri bulunursa tartımı onun önünde damgalı kantarla yapıyoruz. Sökümü biz yapıyoruz, ücret almıyoruz. Sezon kapanırken evi kilitlemeden önce eski cihazları kapı önüne bırakmanız da yeterli; fiyat konuşulduysa biz gelip alırız.",
+   "Köy tarafındaki eski evlerde ise taş ev restorasyonlarından sökülen eski demir kapı, pencere demiri, sac çatı, kurşun ve bakır boru çıkıyor. Koruma altındaki alanlara yakın çalışırken söktüğümüz parçayı dikkatle alıyor, etrafa zarar vermeden yüklüyoruz; iş bitince alanı süpürüp temiz bırakıyoruz. Bakır, alüminyum ve kabloda alt sınırımız yok. Demir ve karışık hurda azsa sizi Turgutreis ve Gümüşlük rotasındaki komşu adreslerle birleştiriyoruz. Ödeme, yüklemeden önce elden nakit yapılır. İş bitince alanı süpürüp temiz teslim ediyoruz. Kurşun ve bakır gibi değerli kalemleri ayrı tartıyor, karışık demir fiyatından hesaplamıyoruz."
+  ],
+  "kalemler": [
+   "Havuz pompası ve filtre kazanı",
+   "Klima ve termosifon",
+   "Güneş enerjisi tankı",
+   "Paslı pergola ve bahçe mobilyası",
+   "Eski demir kapı ve pencere demiri",
+   "Kurşun ve bakır boru"
+  ],
+  "ulasim": "Aracımız Bodrum-Turgutreis yoluyla Turgutreis'e gelir, oradan kuzeye, Gümüşlük yönüne giden yolla Peksimet'e ve Kadıkalesi sahiline geçer. Kadıkalesi'nde villa ve site yolları genelde araca uygundur; köy içindeki eski sokaklar dardır. Uzak mahallelerimizden olduğu için alım aynı gün içinde, rota planıyla yapılır; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Kadıkalesi'ndeki yazlığınızın havuz ve klima yenilemesini sezon açılmadan önce yaptırırsanız sökülen eski cihazları aynı gün alıp alanı temiz bırakırız.",
+  "sss": [
+   {
+    "s": "Kadıkalesi Peksimet'e mi bağlı, oraya da geliyor musunuz?",
+    "c": "Kadıkalesi, Peksimet Mahallesi'nin kıyı kesimidir. Kadıkalesi'ndeki villa ve sitelere de, köy içindeki evlere de geliyoruz. Fiyatı önceden telefonda söylüyor, damgalı kantarla tartıyoruz. Ödeme yüklemeden önce elden nakit yapılır. Az miktardaki demiri komşu adreslerle birleştiriyoruz."
+   },
+   {
+    "s": "Havuz pompası ve filtre kazanını hurdaya verebilir miyim?",
+    "c": "Verebilirsiniz. Pompa motoru bakır sargılıdır, kazan ve bağlantılar ise malzemesine göre ayrı tartılır. Sökümü biz yapıyoruz, ücret almıyoruz. Önce fotoğraf gönderin, fiyatı netleştirelim. Sökme işleminde havuz çevresine zarar vermemeye özen gösteriyoruz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Peksimet, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Peksimet,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   },
+   {
+    "ad": "Muğla İl Kültür ve Turizm Müdürlüğü, Bodrum tanıtım broşürü",
+    "url": "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf"
+   },
+   {
+    "ad": "Kültür Envanteri, Peksimet Kilisesi",
+    "url": "https://kulturenvanteri.com/en/yer/peksimet-kilisesi/"
+   },
+   {
+    "ad": "Karar, Kadıkalesi'nde tarihe yolculuk",
+    "url": "https://www.karar.com/sehir-haberleri/kadikalesinde-tarihe-yolculuk-2042004"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Gümüşlük",
+  "slug": "gumusluk",
+  "ek": {
+   "de": "Gümüşlük'te",
+   "e": "Gümüşlük'e",
+   "den": "Gümüşlük'ten",
+   "in": "Gümüşlük'ün"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Bodrum Yarımadası'nın batı ucunda, antik Myndos'un üzerine kurulu balıkçı koyu; Turgutreis'e yaklaşık 6,5 km, Bodrum merkezine kuş uçuşu yaklaşık 17 km",
+  "merkeze_km": 17,
+  "lat": 37.0539,
+  "lng": 27.2369,
+  "komsular": [
+   "koyunbaba",
+   "peksimet",
+   "derekoy",
+   "turgutreis"
+  ],
+  "semtler": [],
+  "karakter": [
+   "koy",
+   "turizm",
+   "villa",
+   "konut"
+  ],
+  "tanitim": [
+   "Gümüşlük, antik Myndos kentinin üzerine kurulmuş bir koy yerleşimidir. 4 Kasım 1998'de belde oldu, 2012'de 6360 sayılı kanunla mahalleye dönüştü; 2024 nüfusu 4.718'dir. Akademik bir çalışmada adının, eski çağlarda burnun ucunda bulunan gümüş ocaklarından geldiği aktarılır. Myndos, Lelegler tarafından kurulan sekiz kentten biri sayılır ve Hristiyanlık döneminde piskoposluk merkezi olmuştur. Bugün Gümüşlük SİT alanıdır ve koruma altındadır. Bakanlık tanıtımına göre Antonius ile Kleopatra'nın Roma'ya yelken açtıklarında burada mola verdiği bilinir.",
+   "Kültür ve Turizm Bakanlığı tanıtımına göre koyun karşısındaki Tavşan Adası'na denizin içinden yürüyerek gidilebilir ve kısmen sular altındaki Myndos kalıntıları görülebilir. Adada Apollon'a ait bir kült alanına işaret eden yazıt bulunmuştur. Sahil boyunca sıralanan balık lokantaları, yöreye özgü el işi ve takı dükkânları ile çarşamba günü kurulan pazar Gümüşlük'ün gündelik yüzüdür. Yaz aylarında burada Gümüşlük Uluslararası Klasik Müzik Festivali düzenlenir. Yerleşim, küçük bir köy olma özelliğini büyük ölçüde korur."
+  ],
+  "hurda": [
+   "Gümüşlük'te çalışırken önce şunu biliyoruz: burası koruma altında bir yer ve yapıların çoğu eski taş evler ya da onların dokusuna uyumlu yeni evler. Restorasyon ve tadilatlarda çıkan hurda buna göre şekilleniyor: eski demir kapı ve kepenk, dövme parmaklık, sac çatı parçası, kurşun ve bakır tesisat, eski termosifon ve kazan. Bu parçaları etrafa zarar vermeden söküp taşıyoruz, iş bitince yükleme yaptığımız yeri süpürüp temiz bırakıyoruz. Söküm ve nakliye için ücret almıyoruz. Kilo fiyatını önceden telefonda söylüyor, tartımı damgalı kantarla gözünüzün önünde yapıyoruz.",
+   "Sahildeki balık lokantaları ise sezon başında ve sonunda mutfak yeniler. Paslanmaz tezgâh, eski ızgara ve ocak, buz makinesi, soğutucu teşhir dolabı, davlumbaz ve dış ünite bu işletmelerden çıkan başlıca kalemler. Gümüşlük hurdacı arayan işletmelerle faturalı çalışıyor, ödemeyi isteyene havale ya da EFT ile yapıyoruz. Balıkçı teknelerinden çıkan eski motor, zincir ve paslanmaz aksam da aldığımız kalemler arasında. Kilo fiyatını önceden telefonda söylüyor, yerinde değiştirmiyoruz. Ödeme bireysel işlerde yüklemeden önce elden nakit yapılır; az miktardaki demiri Koyunbaba ve Peksimet'teki komşu adreslerle birleştiriyoruz."
+  ],
+  "kalemler": [
+   "Lokanta mutfak paslanmazı",
+   "Buz makinesi ve soğutucu dolap",
+   "Eski demir kapı ve kepenk",
+   "Kurşun ve bakır tesisat",
+   "Termosifon ve kazan",
+   "Tekne motoru ve zincir"
+  ],
+  "ulasim": "Aracımız Bodrum-Turgutreis yoluyla yarımadanın batısına gelir ve Gümüşlük'e iner. Koya yakın kesimde yollar dar ve yaz akşamları yoğundur; sahil şeridine araç yaklaşamayabilir, bu durumda yüklemeyi en yakın uygun noktadan yapıyoruz. Uzak mahallelerimizden olduğu için alım aynı gün içinde yapılır; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Sahildeki lokantalarda işi öğle öncesine ya da sezon kapandıktan sonraya planlamak en rahatıdır; çarşamba pazar günü ise koya iniş yolu daha kalabalık olur.",
+  "sss": [
+   {
+    "s": "Gümüşlük'teki taş evimizin restorasyonundan çıkan eski demir kapıları alır mısınız?",
+    "c": "Alırız. Kapı, kepenk, parmaklık ve sac parçaları söküp taşıyoruz; ücret almıyoruz. Koruma altındaki dokuya zarar vermemek için yüklemeyi dikkatle yapıyor, alanı süpürüp teslim ediyoruz. Fiyatı fotoğraftan önceden söylüyoruz. Ödeme yüklemeden önce elden nakit."
+   },
+   {
+    "s": "Lokantamızın sahile yakın, araç giremiyor. Ne yapıyorsunuz?",
+    "c": "Aracı en yakın uygun noktaya bırakıp malzemeyi oraya biz taşıyoruz. Ağır cihazlar için ekip sayısını buna göre planlıyoruz. İşletmelerle faturalı çalışıyor, ödemeyi havale veya EFT ile yapabiliyoruz. Fiyatı önceden telefonda söylüyoruz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Gümüşlük, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9Fl%C3%BCk,_Bodrum"
+   },
+   {
+    "ad": "Muğla İl Kültür ve Turizm Müdürlüğü, Bodrum tanıtım broşürü",
+    "url": "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   },
+   {
+    "ad": "Bursa Uludağ Üniversitesi açık erişim, Myndos-Asar Adası Apollon Arkhegetes kutsal alanı",
+    "url": "https://acikerisim.uludag.edu.tr/items/1741a89a-7c31-469c-a7fb-e75d8548d7b3"
+   },
+   {
+    "ad": "Bursa Uludağ Üniversitesi açık erişim, Myndos Asar Adası mezarları",
+    "url": "https://acikerisim.uludag.edu.tr/entities/publication/5bee12ea-0e97-4cf8-8282-0d713eeafe0e"
+   },
+   {
+    "ad": "Bodrum Belediyesi, Bodrum Tanıtım Kitapçığı",
+    "url": "https://bodrum.bel.tr/upload/basili_kaynaklar/Bodrum_Tanitim_Kitapcigi_(TR).pdf"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Koyunbaba",
+  "slug": "koyunbaba",
+  "ek": {
+   "de": "Koyunbaba'da",
+   "e": "Koyunbaba'ya",
+   "den": "Koyunbaba'dan",
+   "in": "Koyunbaba'nın"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Gümüşlük'ün kuzeyinde, yarımadanın batı kıyısında; Bodrum merkezine kuş uçuşu yaklaşık 17 km",
+  "merkeze_km": 17,
+  "lat": 37.0719,
+  "lng": 27.245,
+  "komsular": [
+   "gumusluk",
+   "derekoy",
+   "yalikavak"
+  ],
+  "semtler": [],
+  "karakter": [
+   "villa",
+   "konut",
+   "koy"
+  ],
+  "tanitim": [
+   "Koyunbaba, Bodrum Yarımadası'nın batı kıyısında, Gümüşlük'ün kuzeyinde yer alan mahalledir. Bodrum Ticaret Odası'nın mahalle nüfus tablosunda 2016'dan itibaren ayrı bir mahalle olarak görünür; aynı yıl Gümüşlük'ün kayıtlı nüfusunda belirgin bir düşüş vardır. Koyunbaba'nın nüfusu 2016'da 1.754 iken 2024'te 2.794'e çıkmıştır; yani son on yılda yarımadanın hızla büyüyen küçük mahallelerinden biridir. Bodrum Ticaret Odası tablosuna göre bu artış hemen her yıl sürmüştür.",
+   "Mahalle hakkında yayımlanmış resmi kaynak oldukça sınırlıdır; Vikipedi maddesi de yalnızca konum ve nüfus bilgisi verir. Bildiğimiz şu: Koyunbaba, Gümüşlük ile aynı kıyı şeridini paylaşır ve Gümüşlük'ten kuzeye, Yalıkavak yönüne doğru uzanır. Son yıllardaki hızlı nüfus artışı, mahallede yeni konut yapılaşmasının sürdüğüne işaret eder. Gümüşlük'ün SİT alanı ve Myndos kalıntıları mahallenin hemen güneyindedir. Bu nedenle sayfada yalnızca kaynağa dayanan bilgileri veriyoruz."
+  ],
+  "hurda": [
+   "Koyunbaba'da yapılaşma yeni olduğu için iki tür iş geliyor. Birincisi devam eden inşaatlar: villa ve site şantiyelerinden inşaat demiri firesi, kalıp bağlantıları, iskele parçası, elektrik kablosu artığı ve tesisat bakırı çıkıyor. Şantiyelere konteyner bırakıyor, dolduğunda alıyor, gerekirse periyodik toplama yapıyoruz. Firmalarla faturalı çalışıyor, ödemeyi havale ya da EFT ile yapıyoruz. Her alımda tartım damgalı kantarla yapılır ve kantar fişi verilir. İnşaat bitince şantiyede kalan son hurdayı da toplayıp alanı süpürüp temiz teslim ediyoruz; ağır parça varsa vinçli araç getiriyoruz. Kalıp ve iskele parçalarını türüne göre ayırıyoruz.",
+   "İkincisi, ilk kurulan evlerde değişime gelen cihazlar: klima, havuz pompası, termosifon, güneş enerjisi tankı, eski beyaz eşya. Bahçe duvarı ve korkuluk yenilemesinden de demir çıkıyor. Koyunbaba hurdacı arayan ev sahiplerine fiyatı aracı göndermeden telefonda söylüyoruz; yerinde fiyat kırmıyoruz. Bakır, alüminyum ve kabloda alt sınır yok. Demir ve karışık hurda azsa alımı Gümüşlük rotasındaki komşu adreslerle birleştiriyoruz. Para yüklemeden önce elden nakit verilir. Klimayı, havuz pompasını ve termosifonu biz söküyoruz, ücret almıyoruz. Kantar fişini isteyen her müşterimize veriyoruz."
+  ],
+  "kalemler": [
+   "Şantiye inşaat demiri firesi",
+   "İskele ve kalıp parçası",
+   "Kablo artığı ve tesisat bakırı",
+   "Klima ve havuz pompası",
+   "Güneş enerjisi tankı",
+   "Bahçe korkuluğu demiri"
+  ],
+  "ulasim": "Aracımız Bodrum-Turgutreis yoluyla yarımadanın batısına, oradan Gümüşlük üzerinden kuzeye, Koyunbaba'ya ulaşır. Site ve şantiye girişlerinde vinçli aracın yanaşabileceği noktayı önceden konuşuyoruz. Alım aynı gün içinde yapılır; yoğun sezonda randevuyla net saat veriyoruz. Konum bilgisini WhatsApp'tan paylaşmanız aracı doğru girişe yönlendirmemizi kolaylaştırır.",
+  "ipucu": "Şantiyeniz varsa konteyneri aracın rahat dönebileceği düz bir noktaya koymayı birlikte planlayalım; dolu konteyner o zaman sorunsuz alınır.",
+  "sss": [
+   {
+    "s": "Koyunbaba'daki villa inşaatımız için konteyner bırakır mısınız?",
+    "c": "Bırakırız. Konteyneri şantiyeye koyuyor, dolduğunda ya da belirlediğimiz aralıklarla alıyoruz. Tartım damgalı kantarla yapılır, kantar fişi verilir. Faturalı işlem yapıyor, ödemeyi havale veya EFT ile gönderiyoruz. Ağır parçalar için vinçli araç getiriyoruz."
+   },
+   {
+    "s": "Koyunbaba Gümüşlük'e gelen aracınızın rotasında mı?",
+    "c": "Evet. Koyunbaba, Gümüşlük ve Dereköy adreslerini aynı rotada planlıyoruz. Bu sayede az miktardaki demir hurdayı da komşu adreslerle birleştirip aynı gün alabiliyoruz. Fiyatı önceden telefonda söylüyoruz. Bakır ve kabloda alt sınır yok."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Koyunbaba, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Koyunbaba,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   },
+   {
+    "ad": "Vikipedi, Gümüşlük, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/G%C3%BCm%C3%BC%C5%9Fl%C3%BCk,_Bodrum"
+   }
+  ]
+ },
+ {
+  "ad": "Dereköy",
+  "slug": "derekoy",
+  "ek": {
+   "de": "Dereköy'de",
+   "e": "Dereköy'e",
+   "den": "Dereköy'den",
+   "in": "Dereköy'ün"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Turgutreis'in kuzeydoğusunda, yarımadanın iç kesiminde; Bodrum merkezine yaklaşık 15 km",
+  "merkeze_km": 15,
+  "lat": 37.0425,
+  "lng": 27.2839,
+  "komsular": [
+   "turgutreis",
+   "gurece",
+   "gumusluk",
+   "koyunbaba",
+   "akcaalan",
+   "peksimet"
+  ],
+  "semtler": [],
+  "karakter": [
+   "konut",
+   "tarim",
+   "villa"
+  ],
+  "tanitim": [
+   "Dereköy, 2012'ye kadar Bodrum'a bağlı bir köydü; Muğla'nın büyükşehir olmasıyla mahalle statüsüne geçti. Bodrum merkezine yaklaşık 15 km uzaklıktadır. Turgutreis'in coğrafyası üzerine yapılan akademik bir çalışmada, Turgutreis arazisinin kuzeydoğudan Dereköy arazisiyle çevrili olduğu yazılır. Yani Dereköy, kıyıdaki Turgutreis ile Gümüşlük'ün arka tarafında, yarımadanın iç kesimindeki tepelik alanda yer alır. Mahalle, Bodrum Ticaret Odası tablosunda 2014'ten bu yana her yıl nüfus artışı gösteren yerleşimlerdendir.",
+   "Dereköy'ün nüfusu küçük ama düzenli artıyor: 1997'de 739, 2014'te 986 kişi olan mahallenin 2024 nüfusu 1.419'dur. Kıyı mahallelerinin aksine burada otel ve sahil işletmesi yoğunluğu yoktur; yerleşim, köy dokusunun çevresine yayılan konutlardan oluşur. Mahalle, kıyıya inen Turgutreis ve Gümüşlük ile yakın komşuluk içinde, ama onların sezon temposundan uzak bir iç yerleşimdir. Bu yüzden mahallede çıkan hurda da kıyıdaki otel ve lokantalardan değil, ağırlıkla ev ve bahçeden gelir."
+  ],
+  "hurda": [
+   "Dereköy'de bizi çağıranlar çoğunlukla yerleşik aileler ve köy evini yenileyen yeni sahipler. Eski evlerden sökülen soba ve soba borusu, eski kazan, galvaniz su borusu, demir kapı ve pencere parmaklığı, sac çatı ve oluk çıkar. Bahçesi olan evlerde kullanılmayan su deposu, su motoru, el arabası, eski tarım aletleri ve tel örgü de listeye girer. Dereköy hurdacı arayanlardan önce fotoğraf istiyoruz; fiyatı aracı göndermeden telefonda net söylüyoruz. Söküm ve taşıma bizden, ücret almıyoruz. Söylediğimiz fiyat, ödediğimiz fiyattır. Yerinde 'bu karışık çıktı' diyerek pazarlık açmıyoruz.",
+   "Köy içindeki adreslerde miktar çoğu zaman tek seferlik ve küçük olur. Bakır, alüminyum ve kabloda alt sınırımız yok, birkaç kilo için de geliriz. Demir ve karışık hurdada genelde 100 kilonun üzerini arıyoruz; daha azsa sizi Turgutreis ya da Gümüşlük rotasındaki komşu adreslerle birleştirip aynı gün alıyoruz. Tartımı damgalı kantarla gözünüzün önünde yapıyor, ödemeyi hurda araca yüklenmeden önce elden nakit veriyoruz. Arazi içinden taşıma ve söküm bizden. İş bitince alanı süpürüp temiz bırakıyoruz. Kantar fişini isteyene veriyoruz."
+  ],
+  "kalemler": [
+   "Soba, soba borusu ve kazan",
+   "Galvaniz su borusu",
+   "Demir kapı ve parmaklık",
+   "Su deposu ve motoru",
+   "Eski tarım aletleri",
+   "Tel örgü",
+   "Sac çatı ve oluk"
+  ],
+  "ulasim": "Dereköy'e Bodrum-Turgutreis yolundan yarımadanın iç kesimine ayrılan yolla ulaşılır. Köy içindeki yollar dar ve yer yer eğimlidir; arazi içindeki evlere giden toprak yollarda aracın girebileceği noktayı önceden konuşuyoruz. Alım aynı gün içinde, Turgutreis ve Gümüşlük rotasıyla birlikte planlanır; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Hurdanız bahçenin farklı köşelerine dağılmışsa tek bir noktada toplamanız gerekmez; konumları fotoğrafla bildirin, toplamayı biz yaparız.",
+  "sss": [
+   {
+    "s": "Dereköy'deki evimizden sadece eski soba ve birkaç boru çıkacak, gelir misiniz?",
+    "c": "Geliriz. Miktar azsa alımı Turgutreis veya Gümüşlük'teki komşu adreslerle aynı rotaya koyuyor, aynı gün alıyoruz. Önce fotoğraf gönderin; fiyatı telefonda söyleyelim, araç geldiğinde değişmesin. Bakır ve kabloda alt sınır yok."
+   },
+   {
+    "s": "Toprak yoldan bahçenin içine kadar girebiliyor musunuz?",
+    "c": "Yol uygunsa giriyoruz. Değilse aracı en yakın uygun noktaya bırakıp malzemeyi biz taşıyoruz, bunun için ücret almıyoruz. Ağır tank ya da makine varsa vinçli aracı ona göre planlıyoruz. Fiyatı önceden telefonda söylüyoruz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Dereköy, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Derek%C3%B6y,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Gürece",
+  "slug": "gurece",
+  "ek": {
+   "de": "Gürece'de",
+   "e": "Gürece'ye",
+   "den": "Gürece'den",
+   "in": "Gürece'nin"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Ortakent'in batısında, yarımadanın iç kesimindeki tepelik alanda küçük bir mahalle; Bodrum merkezine kuş uçuşu yaklaşık 10 km",
+  "merkeze_km": 10,
+  "lat": 37.0392,
+  "lng": 27.3219,
+  "komsular": [
+   "derekoy",
+   "muskebi",
+   "ortakent-yahsi",
+   "yahsi",
+   "islamhaneleri"
+  ],
+  "semtler": [],
+  "karakter": [
+   "konut",
+   "tarim",
+   "villa"
+  ],
+  "tanitim": [
+   "Gürece'nin ilk adı Görücü'dür. Adını, Bodrum Yarımadası'nı gözetleyen ve gözcülük için kullanılan eski bir kaleden aldığı, sonradan Gürece'ye dönüştüğü aktarılır. Mahalle, yarımadanın iç kesiminde, Ortakent'in batısındaki tepelik alanda yer alır. Nüfusu 1997'de 417 iken 2024'te 918'e çıkmıştır; yarımadanın küçük ama büyüyen mahallelerindendir. Bodrum Ticaret Odası tablosunda Gürece'nin nüfusu 2014'ten bu yana her yıl artmıştır. 2000 yılında 426 olan nüfus 2024'te iki katına yaklaşmıştır.",
+   "Gürece sınırları içinde, Lelegler'in Bodrum Yarımadası'nda kurduğu sekiz kentten biri olan Telmissos bulunur. Bodrum Belediyesi'nin tanıtım kitapçığına göre Herodot, kentte bilicilikte ünlü bir Apollon Tapınağı bulunduğunu yazmıştır; tapınaktan bugüne iz kalmamış, ancak köyün üzerindeki tepede Helenistik döneme ait burç kalıntıları görülebilir. Karya Kralı Mausolos'un Telmissos halkını Halikarnassos'a taşıttığı bilinir. Gürece'nin tepelik konumu, eski gözcü kalesinin adına da yansımıştır. Telmissos, Herodot'un andığı kentlerdendir."
+  ],
+  "hurda": [
+   "Gürece küçük bir mahalle ve buradan gelen çağrıların çoğu tek bir evden, tek seferlik oluyor. Köy evlerinde yenileme yapılırken eski soba ve soba borusu, demir kapı, pencere parmaklığı, galvaniz su borusu ve eski termosifon sökülüyor. Bahçe ve arazisi olanlardan su deposu, motor, eski tarım aletleri ve tel çit çıkıyor. Gürece hurdacı arayan herkese aynı şeyi söylüyoruz: fotoğrafı gönderin, kilo fiyatını telefonda net verelim; araç geldiğinde o fiyat değişmez. Sökümü ve taşımayı biz yapıyoruz, ücret almıyoruz. Eski köy evlerinde bodrum ya da ahırda biriken karışık hurdayı ayıklamadan alıyor, türlerine ayırmayı biz yapıyoruz.",
+   "Mahallede yapılan yeni müstakil ev inşaatlarında da işimiz var. Şantiyeden çıkan inşaat demiri firesi, kalıp bağlantısı, kablo artığı ve tesisat bakırı için konteyner bırakabiliyor, dolduğunda alabiliyoruz. Az miktardaki demir ve karışık hurdayı Ortakent ve Dereköy'deki komşu adreslerle birleştirerek alıyoruz; bakır, alüminyum ve kabloda alt sınır yok. Tartım damgalı kantarla gözünüzün önünde yapılır. Ödeme yüklemeden önce elden nakit, kurumsal işlerde faturalı. İş bitince alanı süpürüp temiz teslim ediyoruz. İş bitince yükleme alanını süpürüp temiz bırakıyoruz. Ağır parçalar için vinçli araç getiriyoruz."
+  ],
+  "kalemler": [
+   "Soba ve soba borusu",
+   "Demir kapı ve parmaklık",
+   "Galvaniz boru ve termosifon",
+   "Su deposu ve motor",
+   "Tel çit",
+   "Şantiye demir firesi",
+   "Kablo artığı"
+  ],
+  "ulasim": "Gürece'ye Bodrum-Turgutreis yolundan iç kesime ayrılan yolla ulaşılır. Köy içindeki yollar dardır; bazı evlere büyük araçla yanaşmak mümkün olmayabilir, bu durumda yüklemeyi en yakın uygun noktadan yapıyoruz. Alım aynı gün içinde, Ortakent rotasıyla birlikte planlanır; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Evinize giden yol dar ve dik ise konumu WhatsApp'tan paylaşırken yolun bir fotoğrafını da ekleyin; uygun aracı baştan seçelim.",
+  "sss": [
+   {
+    "s": "Gürece'deki evimize giden yol dik ve dar, kamyon girebilir mi?",
+    "c": "Gerekirse daha küçük araçla geliyoruz ya da aracı en yakın uygun noktada bırakıp malzemeyi biz taşıyoruz. Bunun için ayrıca ücret almıyoruz. Yolun fotoğrafını gönderirseniz baştan doğru aracı planlarız. Ödeme yüklemeden önce elden nakit."
+   },
+   {
+    "s": "Az miktarda demir hurdam var, yine de gelir misiniz?",
+    "c": "Demir ve karışık hurdada genelde 100 kilonun üzerini arıyoruz. Daha azsa alımı Ortakent veya Dereköy'deki komşu adreslerle birleştiriyor, aynı gün alıyoruz. Bakır, alüminyum ve kabloda ise alt sınır yok. Fiyatı telefonda önceden söylüyoruz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Gürece, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/G%C3%BCrece,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Belediyesi, Bodrum Tanıtım Kitapçığı",
+    "url": "https://bodrum.bel.tr/upload/basili_kaynaklar/Bodrum_Tanitim_Kitapcigi_(TR).pdf"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Yalı",
+  "slug": "yali",
+  "ek": {
+   "de": "Yalı'da",
+   "e": "Yalı'ya",
+   "den": "Yalı'dan",
+   "in": "Yalı'nın"
+  },
+  "bolge": "Doğu ve Karaova",
+  "konum": "Bodrum Yarımadası'nın güneydoğusunda, Gökova kıyısındaki Yalıçiftlik bölgesi; Bodrum merkezine yaklaşık 17 km",
+  "merkeze_km": 17,
+  "lat": 37.0331,
+  "lng": 27.4981,
+  "komsular": [
+   "ciftlik",
+   "kizilagac",
+   "mazikoy"
+  ],
+  "semtler": [
+   "Yalıçiftlik",
+   "Çiftlik",
+   "Kızılağaç"
+  ],
+  "karakter": [
+   "koy",
+   "turizm",
+   "villa",
+   "orman",
+   "tarim"
+  ],
+  "tanitim": [
+   "Yalı, Bodrum merkezine yaklaşık 17 km uzaklıkta, yarımadanın Gökova'ya bakan güneydoğu kıyısında yer alır. 21 Ağustos 1998'de belde oldu, 2012'de 6360 sayılı kanunla mahalleye dönüştü. Bodrum Ticaret Odası'nın tablosunda Yalı 2017'ye kadar tek mahalle olarak görünür; 2018'den itibaren aynı alan Çiftlik ve Kızılağaç adlı iki mahalle olarak listelenir. Bu iki mahallenin 2024 nüfusu toplamda 5.400'ün üzerindedir. Bölge bugün halk arasında çoğunlukla Yalıçiftlik adıyla bilinir.",
+   "Kültür ve Turizm Bakanlığı tanıtımında Bodrum'dan yarımadanın aksi yönüne gidildiğinde çam ormanlarının içinden geçilerek uzun plajıyla Yalıçiftlik'e, buradan 4 km ileride tipik bir Ege köyü olan Çiftlikköy'e ulaşıldığı yazılır. Leleglerin sekiz kentinden Syangela'nın Yalıçiftlik'teki Alazeytin mevkiinde olduğu belirtilir. Bu sekiz kent içinde Halikarnassos'un doğusunda kalan tek kent Syangela'dır. Bodrum Belediyesi'nin pazar listesinde Yalı pazarı cuma, Kızılağaç pazarı pazar günü kurulur."
+  ],
+  "hurda": [
+   "Yalıçiftlik'in uzun plajı çevresindeki otel ve sahil sitelerinde iş, sezon başı ve sonundaki toplu yenilemeye dayanıyor. Otel ve sitelerden klima dış üniteleri, endüstriyel mutfak paslanmazı, çamaşırhane makineleri, soğutma dolapları, havuz pompaları ve şezlong demiri çıkıyor. Bu işletmelerle faturalı çalışıyor, ödemeyi havale ya da EFT ile yapıyoruz. Büyük parçalarda vinçli araç getiriyor, sökümü kendimiz yapıyoruz. Yalı hurdacı olarak her alımda tartımı damgalı kantarla yapıyor, kantar fişi veriyoruz. Sezon sonunda tek seferde çok sayıda cihaz çıktığında yükleme listesini önceden alıp aracı ve ekibi buna göre planlıyoruz.",
+   "Kıyıdan içeri, çam ormanı ve köy evleri arasındaki adreslerde hurda daha küçük ölçekli: eski soba, termosifon, galvaniz boru, bahçe kapısı, tel çit, kullanılmayan su motoru. Yarımadanın diğer ucunda olduğumuz için alımı aynı gün içinde, Çiftlik ve Kızılağaç'taki adreslerle birlikte rota planlayarak yapıyoruz. Demir ve karışık hurda azsa komşu adreslerle birleştiriyoruz; bakır, alüminyum ve kabloda alt sınır yok. Fiyatı önceden telefonda söylüyor, parayı yüklemeden önce elden veriyoruz. Söküm ve nakliye ücretsiz; iş bitince alanı süpürüp temiz bırakıyoruz. Sezon dışında da Yalıçiftlik'e düzenli geliyoruz."
+  ],
+  "kalemler": [
+   "Otel ve tatil köyü klimaları",
+   "Endüstriyel mutfak paslanmazı",
+   "Çamaşırhane makineleri",
+   "Havuz pompası",
+   "Şezlong demiri",
+   "Soba ve termosifon",
+   "Galvaniz boru"
+  ],
+  "ulasim": "Aracımız Bodrum'dan yarımadanın doğusuna, Gökova kıyısına inen yolla gelir; yol çam ormanlarının arasından Yalıçiftlik sahiline ulaşır. Sahil bandındaki otel ve site yolları araca uygundur, köy içindeki sokaklar ise dar ve eğimlidir. Alım aynı gün içinde, Çiftlik ve Kızılağaç rotasıyla birlikte yapılır; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Yalı pazarı cuma, Kızılağaç pazarı pazar günü kurulur; o günler köy içi yollar kalabalık olur. Otellerde toplu yenilemeyi sezon kapanışından hemen sonraya planlamak yüklemeyi kolaylaştırır.",
+  "sss": [
+   {
+    "s": "Yalıçiftlik, Çiftlik ve Kızılağaç adreslerine aynı şekilde geliyor musunuz?",
+    "c": "Evet. Eskiden Yalı Mahallesi olan bölge bugün resmi olarak Çiftlik ve Kızılağaç mahallelerine ayrılmış durumda. Üç adı da aynı rotada çalışıyoruz; fiyatı telefonda söylüyor, damgalı kantarla tartıyoruz. Az miktarı komşu adreslerle birleştiriyoruz."
+   },
+   {
+    "s": "Tatil köyümüzün sezon sonu hurdası için fatura kesebilir misiniz?",
+    "c": "Kesebiliriz. Kurumsal ve toplu işlerde faturalı çalışıyor, ödemeyi havale veya EFT ile yapıyoruz. Ağır ekipman için vinçli araç getiriyoruz. Söküm bizden, iş bitince alanı süpürüp temiz teslim ediyoruz. Kantar fişi veriyoruz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Yalı, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Yal%C4%B1,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   },
+   {
+    "ad": "City Population, Muğla yerleşim nüfusları",
+    "url": "https://www.citypopulation.de/en/turkey/mugla/"
+   },
+   {
+    "ad": "Muğla İl Kültür ve Turizm Müdürlüğü, Bodrum tanıtım broşürü",
+    "url": "https://mugla.ktb.gov.tr/Eklenti/104513%2Cbodrum-trpdf.pdf"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   },
+   {
+    "ad": "Bodrum Belediyesi, Bodrum Tanıtım Kitapçığı",
+    "url": "https://bodrum.bel.tr/upload/basili_kaynaklar/Bodrum_Tanitim_Kitapcigi_(TR).pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Karabağ",
+  "slug": "karabag",
+  "ek": {
+   "de": "Karabağ'da",
+   "e": "Karabağ'a",
+   "den": "Karabağ'dan",
+   "in": "Karabağ'ın"
+  },
+  "bolge": "Batı Yarımada",
+  "konum": "Turgutreis'e yukarıdan bakan tepelik alanda, Turgutreis'in ilk yerleşim yeri; Bodrum merkezine kuş uçuşu yaklaşık 15 km",
+  "merkeze_km": 15,
+  "lat": 37.0,
+  "lng": 27.267,
+  "komsular": [
+   "turgutreis",
+   "akcaalan",
+   "akyarlar",
+   "islamhaneleri"
+  ],
+  "semtler": [
+   "Yukarı Karabağ"
+  ],
+  "karakter": [
+   "konut",
+   "site",
+   "tarim"
+  ],
+  "tanitim": [
+   "Karabağ, 15. yüzyılda kurulduğu bilinen ve bugünkü Turgutreis'in ilk yerleşim yeri olan köydür; kasabaya yukarıdan bakan tepede yer alır. Osmanlı kayıtlarında Karabağ ve Karabağ-ı Diğer adlarıyla geçer. Akdeniz'in ünlü Osmanlı denizcisi Turgut Reis'in Karabağ'da doğduğu kabul edilir; Turgutreis adı da bu yüzden verilmiştir. 1946'da Akyarlar, Karabağ köyüne bağlı mahallelerin birleşmesiyle ayrı köy oldu; 1952'de ise Karabağ, Akçaalan ile birleştirilerek Karatoprak bucağını oluşturdu.",
+   "Bodrum Belediyesi'nin yayımladığı sempozyum kitabına göre Saint Jean saldırıları döneminde kıyı yerleşimleri tepelere çekilmiş, köyün adına 'Yukarı' sıfatı bu şekilde eklenmiştir. Yukarı Karabağ'a doğru tepelik arazide, Osmanlı denizcilerine peksimet üreten beş değirmenden üçünün harap gövdesi bugün de görülebilir. Karabağ, Bodrum Ticaret Odası tablosunda 2016'dan itibaren ayrı mahalle olarak yer alır; nüfusu 2016'da 5.169 iken 2024'te 7.328'e çıkmıştır. Bu rakamla Turgutreis Mahallesi'nden daha kalabalıktır."
+  ],
+  "hurda": [
+   "Karabağ son on yılda hızla büyüdü ve bunun izi hurdada görülüyor. Tepeye yayılan yeni site ve müstakil evlerde ilk kurulan kombi, klima, termosifon ve güneş enerjisi sistemleri değişim yaşına geliyor. Sitelerde ortak alan yenilemesinden hidrofor, pompa, eski çit ve aydınlatma direği çıkıyor. Site yönetimleriyle faturalı çalışıyor, ödemeyi havale ya da EFT ile yapıyoruz. Karabağ hurdacı arayan ev sahiplerine ise fiyatı aracı göndermeden telefonda söylüyoruz; yerinde fiyat kırmıyoruz. Söküm ve nakliye ücretsiz; iş bitince alanı süpürüp temiz teslim ediyoruz. Kurumsal işlerde fatura kesiyoruz.",
+   "Köyün eski çekirdeğinde iş farklı: taş ev yenilemelerinden çıkan eski demir kapı, pencere demiri, soba ve soba borusu, eski kazan, galvaniz ve kurşun boru. Tepelik ve eğimli sokaklarda ağır parçaları aracın yanaşabildiği noktaya biz taşıyoruz, bunun için ücret istemiyoruz. Devam eden inşaatlar için şantiyeye konteyner bırakabiliyoruz. Tartım damgalı kantarla gözünüzün önünde yapılır, isteyene kantar fişi verilir. Bireysel adreslerde ödeme, hurda araca yüklenmeden önce elden nakit. Az miktardaki demiri Turgutreis ve Akçaalan'daki komşu adreslerle aynı rotada birleştiriyoruz. Ağır parçalar için vinçli araç getiriyoruz."
+  ],
+  "kalemler": [
+   "Kombi ve klima",
+   "Güneş enerjisi sistemi",
+   "Hidrofor ve pompa",
+   "Eski demir kapı ve pencere demiri",
+   "Soba ve kazan",
+   "Galvaniz ve kurşun boru",
+   "Şantiye demir firesi"
+  ],
+  "ulasim": "Aracımız Bodrum-Turgutreis yoluyla Turgutreis'e gelir ve kasabanın üst tarafındaki tepelik alana, Karabağ'a çıkar. Site yolları genelde araca uygundur; eski köy çekirdeğinde sokaklar dar, dik ve virajlıdır. Alım aynı gün içinde, Turgutreis ve Akçaalan rotasıyla birlikte yapılır; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Eski köy kısmındaysanız aracın dönebileceği en yakın düz noktayı konumla birlikte bildirin; dar ve dik sokakta yüklemeyi o noktadan planlarız.",
+  "sss": [
+   {
+    "s": "Karabağ'daki sitemizin ortak alan yenilemesi için toplu alım yapıyor musunuz?",
+    "c": "Yapıyoruz. Hidrofor, pompa, çit, direk ve kablo gibi kalemleri tek seferde alıyoruz. Faturalı işlem yapıyor, ödemeyi havale veya EFT ile gönderiyoruz. Söküm ve nakliye ücretsiz, alanı temiz teslim ediyoruz. İsteyene kantar fişi veriyoruz."
+   },
+   {
+    "s": "Yukarı Karabağ'daki taş evimizin eski kapı ve demirlerini alır mısınız?",
+    "c": "Alırız. Söküp aracın yanaşabildiği noktaya kadar biz taşıyoruz. Fiyatı fotoğraftan önceden söylüyor, damgalı kantarla tartıyoruz. Ödeme yüklemeden önce elden nakit yapılır. İsteyene kantar fişi veriyoruz. Söküm ücretsiz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Karabağ, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Karaba%C4%9F,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Belediyesi, 1. Turgut Reis Türk Denizcilik Tarihi Sempozyumu (İ. Güner, Turgutreis Kasabası'nın Coğrafyası)",
+    "url": "https://www.bodrum.bel.tr/upload/basili_kaynaklar/1_Turgut_Reis_Turk_Denizcilik_Tarihi_Sempozyumu.pdf"
+   },
+   {
+    "ad": "Vikipedi, Turgutreis",
+    "url": "https://tr.wikipedia.org/wiki/Turgutreis"
+   },
+   {
+    "ad": "Vikipedi, Akyarlar, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Akyarlar,_Bodrum"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   }
+  ]
+ },
+ {
+  "ad": "Bahçeyaka",
+  "slug": "bahceyaka",
+  "ek": {
+   "de": "Bahçeyaka'da",
+   "e": "Bahçeyaka'ya",
+   "den": "Bahçeyaka'dan",
+   "in": "Bahçeyaka'nın"
+  },
+  "bolge": "Doğu ve Karaova",
+  "konum": "Bodrum'un doğusunda, Karaova tarafında, Çömlekçi'nin yakınındaki küçük kırsal mahalle; Bodrum merkezine yaklaşık 33 km",
+  "merkeze_km": 33,
+  "lat": 37.138,
+  "lng": 27.68,
+  "komsular": [
+   "comlekci",
+   "mumcular",
+   "karaova"
+  ],
+  "semtler": [],
+  "karakter": [
+   "tarim",
+   "konut",
+   "ova"
+  ],
+  "tanitim": [
+   "Bahçeyaka, Bodrum ilçe merkezine yaklaşık 33 km, Muğla il merkezine yaklaşık 120 km uzaklıktadır. Eskiden Çömlekçi köyüne bağlı bir mahalleydi; 15 Ağustos 1952'de ayrı köy statüsü kazandı ve 2012'de Muğla'nın büyükşehir olmasıyla Bodrum'a bağlı mahalle oldu. Nüfusu uzun yıllardır küçük ve dengelidir: 1955'te 342, 2000'de 903, 2024'te 816 kişi. Yarımadanın turizm kıyılarından uzak, Karaova tarafındaki kırsal yerleşimlerdendir. Bodrum Ticaret Odası tablosunda 2024 nüfusu yine 816 olarak görünür.",
+   "Bahçeyaka'nın bağlı olduğu eski köy Çömlekçi, bir gazete yazısında Bodrum'un en eski iki yerleşiminden biri olarak anılır; halkın yüzyıllara dayanan bir yörük geçmişi vardır, peynir ve yoğurt yapılır, zeytin ve zeytinyağı üretilir. Yakındaki Mumcular Barajı 1991'de tamamlanmış, tarımsal sulama ve kullanma suyu için yapılmıştır; eski Çömlekçi yerleşiminin kalıntıları baraj sularının altında kalmıştır. Bodrum Belediyesi'nin tanıtımında Karaova, üzüm bağlarıyla anılır. Bahçeyaka da bu tarım ve hayvancılık ağırlıklı dokunun parçasıdır."
+  ],
+  "hurda": [
+   "Bahçeyaka'da hurda çoğunlukla tarımdan ve köy evinden çıkıyor. Zeytinlik ve bahçesi olan ailelerden eski sulama borusu, damla sulama hattı artığı, su motoru, depo tankı, el arabası, pulluk ve çapa gibi tarım aletleri, paslı tel örgü ve direk geliyor. Hayvancılık yapan evlerde eski yemlik, suluk, ağıl demiri ve sac çatı da bu listeye giriyor. Bahçeyaka hurdacı arayanlara fiyatı aracı göndermeden telefonda net söylüyoruz; uzak diye yerinde fiyat düşürmüyoruz. Bakır ve alüminyum içeren motor, kablo ve sargılarda alt sınırımız yok. Söküm ve nakliye ücretsiz.",
+   "Ağır parçalar da çıkıyor: eski traktör aksamı, römork şasisi, kullanılmayan pompa ya da jeneratör. Bunlar için vinçli araç getiriyor, tarla ya da avlu içinden sökme ve taşımayı biz yapıyoruz; ücret almıyoruz. Bahçeyaka uzak mahallelerimizden olduğu için alımı aynı gün içinde, Çömlekçi ve Mumcular adresleriyle birlikte planlıyoruz. Demir az ise komşu köy adresleriyle birleştiriyoruz. Tartım damgalı kantarla yapılır, ödeme yüklemeden önce elden nakit. İş bitince yükleme yaptığımız avlu ya da tarla kenarını süpürüp temiz bırakıyoruz. Kantar fişi isteyene veriyoruz. Fiyatı önceden telefonda söylüyoruz."
+  ],
+  "kalemler": [
+   "Sulama borusu ve damla sulama artığı",
+   "Su motoru ve depo tankı",
+   "Eski tarım aletleri",
+   "Traktör aksamı ve römork şasisi",
+   "Ağıl demiri ve sac çatı",
+   "Tel örgü ve direk",
+   "Jeneratör ve pompa"
+  ],
+  "ulasim": "Aracımız Bodrum'dan yarımadanın doğusuna, Mumcular ve Karaova tarafına gider; Bahçeyaka bu kırsal yolların üzerindedir. Köy içinde yollar dar, tarlalara giden kısımlar yer yer topraktır; aracın girebileceği noktayı önceden konuşuyoruz. Uzak mahalle olduğu için alım aynı gün içinde, rota planıyla yapılır; yoğun sezonda randevuyla net saat veriyoruz.",
+  "ipucu": "Tarlanızdaki ağır makine veya römork şasisini bildirirken yaklaşık ölçüsünü ve tarlaya giden yolun durumunu da yazın; vinçli aracı buna göre getiririz.",
+  "sss": [
+   {
+    "s": "Bahçeyaka çok uzak, yine de gelir misiniz?",
+    "c": "Geliriz. Uzak mahallelerde alımı aynı gün içinde, rota planlayarak yapıyoruz. Miktar azsa Çömlekçi ve Mumcular'daki komşu adreslerle birleştiriyoruz. Fiyatı telefonda söylüyoruz; uzaklık yüzünden yerinde fiyat düşürmüyoruz. Az miktardaki kabloda da alt sınır yok."
+   },
+   {
+    "s": "Tarladaki eski traktör aksamını ve römorku nasıl alıyorsunuz?",
+    "c": "Ağır parçalar için vinçli araçla geliyoruz. Sökme ve taşıma bizden, ücret almıyoruz. Tartımı damgalı kantarla gözünüzün önünde yapıyor, parayı hurda araca yüklenmeden önce elden nakit veriyoruz. İsterseniz kantar fişi veriyoruz."
+   }
+  ],
+  "kaynaklar": [
+   {
+    "ad": "Vikipedi, Bahçeyaka, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/Bah%C3%A7eyaka,_Bodrum"
+   },
+   {
+    "ad": "Vikipedi, Çömlekçi, Bodrum",
+    "url": "https://tr.wikipedia.org/wiki/%C3%87%C3%B6mlek%C3%A7i,_Bodrum"
+   },
+   {
+    "ad": "Vatan, Küpte zeytinyağı merkezi: Çömlekçi (Engin Akın)",
+    "url": "https://www.gazetevatan.com/yazarlar/engin-akin/kupte-zeytinyagi-merkezi-comlekci-727978"
+   },
+   {
+    "ad": "CNN Türk, Sular çekildi, 3 asırlık köy ortaya çıktı (20.11.2016)",
+    "url": "https://cnnturk.com/turkiye/sular-cekildi-3-asirlik-koy-ortaya-cikti-575439"
+   },
+   {
+    "ad": "Bodrum Belediyesi, Bodrum Tanıtım Kitapçığı",
+    "url": "https://bodrum.bel.tr/upload/basili_kaynaklar/Bodrum_Tanitim_Kitapcigi_(TR).pdf"
+   },
+   {
+    "ad": "Bodrum Ticaret Odası, Bodrum Mahallelere Göre Nüfusun Dağılımı (2014-2024)",
+    "url": "https://www.bodto.org.tr/d/file/istatistikler.pdf"
+   }
+  ]
+ }
+]
