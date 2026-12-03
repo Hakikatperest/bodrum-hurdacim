@@ -10,6 +10,7 @@ Denetim:   yasak iddia, kırık iç link, eksik alan, tekrar eden title/descript
 Anasayfanın stilleri/JS'i index.html'den kopyalanır; anasayfa stili değişirse yeniden çalıştır.
 """
 import html, json, os, re, sys, glob, hashlib, math, datetime
+from w4_imza import imza_ic as _w4_ic, imza_tam as _w4_tam  # Web4Medya imzası tek kaynak
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://bodrumhurdacim.com.tr/"
@@ -238,7 +239,7 @@ def son(onek, M, wa_metin="Merhaba, hurda alımı için bilgi almak istiyorum.")
     </div>
     <div class="footer-bottom">
       <div>© 2026 Bodrum Hurdacım. Tüm hakları saklıdır.</div>
-      <div class="footer-credit">Bu site <a href="https://www.web4medya.com/" target="_blank" rel="noopener" class="w4m">Web<span class="four">4</span>Medya</a> tarafından özenle kodlanmıştır</div>
+      {_w4_tam('html.w4i-gorunur #onlineToast{opacity:0!important;visibility:hidden!important;pointer-events:none!important}', True)}
     </div>
   </div>
 </footer>
