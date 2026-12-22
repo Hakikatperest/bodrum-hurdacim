@@ -17,9 +17,20 @@ SITE = "https://bodrumhurdacim.com.tr/"
 TEL, TEL_G, WA = "+905301213551", "0530 121 35 51", "905301213551"
 MAIL = "info@bodrumhurdacim.com.tr"
 BUGUN = "2026-10-18"   # yayın tarihi SABİT (her build'de değişmesin)
-SURUM = "1"
+SURUM = "2"
 BOLGE_SIRA = ["Merkez", "Batı Yarımada", "Kuzey Kıyı", "Doğu ve Karaova"]
 YASAK = ["en ucuz", "en iyi", "garanti", "lisanslı", "1 numara", "bir numaralı", "%100", "100%", "tl/kg", " tl ", "₺"]
+
+# Site ikonu: Google WebP/data: ikonu kullanmaz; kare, 48'in katı png/ico (seo-denetim/duzeltme/bodrumhurdacim/ikon.py üretir)
+IKON = ('<link rel="icon" href="/favicon.ico" sizes="48x48">\n'
+        '<link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48.png">\n'
+        '<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">\n'
+        '<link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">\n'
+        '<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">')
+# Yazı tipleri kendi sunucumuzda (assets/fonts); @font-face kuralları _src/fonts.css -> anasayfa <style> başına ve site.css'e girer
+FONT_ONYUK = "\n".join(f'<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/{f}.woff2" crossorigin>' for f in
+                       ("bebas-neue-400-latin", "bebas-neue-400-latin-ext", "montserrat-var-latin", "montserrat-var-latin-ext"))
+FONT_CSS = open(os.path.join(KOK, "_src/fonts.css"), encoding="utf-8").read().strip()
 
 e = html.escape
 def ic(yol, onek):  # derinliğe göre göreli iç yol
@@ -56,8 +67,8 @@ def denetle(M, K):
     return h
 
 # ---------------------------------------------------------------- ortak parçalar
-def stil_js_kopyala():
-    s = open(os.path.join(KOK, "index.html"), encoding="utf-8").read()
+def stil_js_kopyala(s=None):
+    if s is None: s = open(os.path.join(KOK, "index.html"), encoding="utf-8").read()
     css = re.search(r"(?s)<style>(.*?)</style>", s).group(1)
     js = [b for b in re.findall(r"(?s)<script>(.*?)</script>", s) if "menuToggle" in b][0]
     os.makedirs(os.path.join(KOK, "assets"), exist_ok=True)
@@ -151,11 +162,9 @@ def bas(title, desc, kanonik, onek, ldjson, og_img="images/hurda-bakir-alimi.web
 <meta property="og:locale" content="tr_TR">
 <meta property="og:image" content="{SITE}{og_img}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23cf5c1a'/%3E%3Ctext x='50' y='70' font-size='58' font-family='Arial,sans-serif' font-weight='bold' fill='%23fff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{IKON}
+{FONT_ONYUK}
 <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="{ic('assets/site.css', onek)}?v={SURUM}">
 {ldjson}
@@ -313,7 +322,7 @@ def mesafe(a, b):
     return math.hypot((a["lat"] - b["lat"]) * 111, (a["lng"] - b["lng"]) * 89)
 
 def mahalle_sayfasi(m, M, K):
-    onek = "../"
+    onek = "/"
     ad, ek, slug = m["ad"], m["ek"], m["slug"]
     url = f"{SITE}{slug}-hurdaci/"
     harita = {x["slug"]: x for x in M}
@@ -324,8 +333,12 @@ def mahalle_sayfasi(m, M, K):
 
     title = f"{ad} Hurdacı - Bodrum Hurdacım | {ad} Hurda Alımı"
     if len(title) > 62: title = f"{ad} Hurdacı - Bodrum Hurdacım"
-    desc = (f"{ek['de']} hurdacı mı arıyorsunuz? Bakır, demir, alüminyum, kablo, beyaz eşya ve klimayı adresinizde "
-            f"damgalı kantarla tartıyor, yüklemeden önce nakit ödüyoruz. {TEL_G}")
+    # description: düz cümle, <=160 karakter, hedef kelime ("{ad} hurdacı") 2 kez; uzun adlarda kısa kalıba düşer
+    desc = next(d for d in (
+        f"{ad} hurdacı olarak adresinize geliyoruz; bakır, demir, alüminyum, kablo ve beyaz eşyayı yerinde tartıp nakit ödüyoruz. {ad} hurdacı telefon: {TEL_G}",
+        f"{ad} hurdacı olarak adresinize geliyoruz; bakır, demir, kablo ve beyaz eşyayı yerinde tartıp nakit ödüyoruz. {ad} hurdacı telefon: {TEL_G}",
+        f"{ad} hurdacı olarak adresinize geliyor, hurdanızı yerinde tartıp nakit ödüyoruz. {ad} hurdacı telefon: {TEL_G}",
+    ) if len(d) <= 160)
     wa = wa_link(f"Merhaba, {ek['de']} hurdam var. Fotoğraf ve konum gönderiyorum, fiyat alabilir miyim?")
 
     # --- genel bloklar: varyantlı
@@ -541,7 +554,7 @@ def harita_svg(M, onek):
     return f'<div class="harita"><svg viewBox="0 0 {W} {H}" role="img" aria-label="Bodrum mahalleleri haritası">{"".join(g)}</svg></div><p class="not">Noktalar mahalle merkezlerinin yaklaşık konumudur; tıklayarak mahalle sayfasına gidebilirsiniz.</p>'
 
 def hub(M):
-    onek, url = "../", SITE + "bodrum-mahalleleri/"
+    onek, url = "/", SITE + "bodrum-mahalleleri/"
     blok = []
     for b in BOLGE_SIRA:
         xs = sorted([m for m in M if m["bolge"] == b], key=lambda m: tr_lower(m["ad"]).translate(str.maketrans("çğıöşü", "cgiosu")))
@@ -551,7 +564,7 @@ def hub(M):
     liste = {"@context": "https://schema.org", "@type": "ItemList", "name": "Bodrum mahallelerinde hurda alımı",
              "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f"{m['ad']} Hurdacı", "url": f"{SITE}{m['slug']}-hurdaci/"} for i, m in enumerate(M)]}
     title = "Bodrum Mahalleleri Hurdacı | 56 Mahallede Hurda Alımı"
-    desc = f"Bodrum'un 56 mahallesinin tamamında hurda alımı: mahallenizi seçin, size özel bilgiyi görün. Yerinde tartım, yükleme öncesi nakit. {TEL_G}"
+    desc = f"Bodrum mahalleleri hurdacı sayfaları: 56 mahallede yerinde tartım, yükleme öncesi nakit. Bodrum mahalleleri listesinden mahallenizi seçin. {TEL_G}"
     govde = f"""
 <section class="ph"><div class="container">
   <nav class="bc" aria-label="Sayfa yolu"><a href="{ic('', onek)}">Anasayfa</a><span>›</span>Bodrum Mahalleleri</nav>
@@ -579,9 +592,9 @@ def kaynak_a(K, anahtar, metin=None):
     return f'<a class="ilink" href="{e(k["url"])}" target="_blank" rel="noopener">{e(metin or k["ad"])}</a>'
 
 def fiyat_sayfasi(M, K):
-    onek, url = "../", SITE + "bodrum-hurda-fiyatlari/"
+    onek, url = "/", SITE + "bodrum-hurda-fiyatlari/"
     title = "Bodrum Hurda Fiyatları - Kilo Fiyatı Nasıl Belirlenir?"
-    desc = f"Bodrum hurda fiyatları neye göre değişir? Bakır, alüminyum, demir, kablo ve beyaz eşyada fiyatı belirleyen etkenler ve fiyatınızı yükseltmenin yolları. {TEL_G}"
+    desc = f"Bodrum hurda fiyatları bakır, alüminyum, demir, kablo ve beyaz eşyada neye göre değişir, anlattık. Güncel Bodrum hurda fiyatları için arayın: {TEL_G}"
     sss = [
         {"s": "Bodrum'da hurda bakırın kilosu ne kadar?", "c": "Bakırın kilo fiyatı her gün değişir; dünya bakır borsasını takip eder. Kalın, temiz bakır ince ve lehimli bakırdan daha değerlidir. Güncel fiyatı öğrenmek için bizi arayın ya da fotoğraf gönderin, o günün fiyatını net söyleyelim."},
         {"s": "Telefonda söylenen fiyat yerinde değişir mi?", "c": "Bizde değişmez. Hurdanın cinsini ve durumunu doğru tarif ettiyseniz söylediğimiz kilo fiyatı yerinde aynen uygulanır. \"Bu karışık çıktı\" deyip pazarlık açmak bizim çalışma şeklimiz değil."},
@@ -633,9 +646,9 @@ def fiyat_sayfasi(M, K):
     return bas(title, desc, url, onek, ldj) + govde + son(onek, M)
 
 def mevzuat_sayfasi(M, K):
-    onek, url = "../", SITE + "hurda-satmadan-once/"
+    onek, url = "/", SITE + "hurda-satmadan-once/"
     title = "Hurda Satmadan Önce Bilmeniz Gerekenler | Bodrum Hurdacım"
-    desc = "Beyaz eşya, klima, akü ve metal hurdası satarken nelere dikkat etmelisiniz? Resmi mevzuat kaynaklarıyla sade bir özet. Bodrum Hurdacım."
+    desc = "Hurda satmadan önce bilmeniz gerekenleri beyaz eşya, klima, akü ve kablo için resmi kaynaklarla özetledik. Hurda satmadan önce okunacak 5 pratik not da burada."
     bolumler = [
         ("atik_yonetimi", "Metal hurdası ve atık toplama", "Metal hurdası, mevzuatta geri kazanılabilir atık olarak geçer. Bu atıkları toplayan ve ayıran tesislerin çevre mevzuatına uygun çalışması gerekir."),
         ("aeee", "Beyaz eşya ve elektronik (AEEE)", "Çalışmayan buzdolabı, çamaşır makinesi, klima ve benzeri cihazlar 'atık elektrikli ve elektronik eşya' sayılır ve ayrı bir yönetmelikle düzenlenir."),
@@ -733,6 +746,10 @@ def anasayfa_ekle(M):
     st = "<!--MAH:CSS--><style>.mah-ana{margin-top:28px;padding:24px;background:#fff;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}.mah-ana h3{font-family:'Poppins',sans-serif;font-size:1.1rem;color:#1e2a33;margin:14px 0 6px}.mah-ana .ag{display:flex;flex-wrap:wrap;gap:8px}.mah-ana .ag a{background:#f5f4f2;border:1px solid #e5e5e5;border-radius:9999px;padding:6px 13px;font-size:.88rem;font-weight:600;color:#1e2a33}.mah-ana .ag a:hover{border-color:#cf5c1a;color:#cf5c1a}</style><!--MAH:CSSSON-->"
     if "<!--MAH:CSS-->" in s: s = re.sub(r"(?s)<!--MAH:CSS-->.*?<!--MAH:CSSSON-->", lambda _: st, s)
     else: s = s.replace("</head>", st + "\n</head>", 1)
+    # yazı tipi kuralları: ilk <style> bloğunun başında, işaretli (site.css'e de buradan kopyalanır)
+    fc = "/*FONT:BAS*/" + FONT_CSS + "/*FONT:SON*/"
+    if "/*FONT:BAS*/" in s: s = re.sub(r"(?s)/\*FONT:BAS\*/.*?/\*FONT:SON\*/", lambda _: fc, s)
+    else: s = s.replace("<style>", "<style>\n" + fc, 1)
     # footer'a mahalleler + rehber linkleri (Hızlı Erişim listesinin sonuna)
     fl = ('<!--MAH:FT--><li><a href="bodrum-mahalleleri/">Tüm Mahalleler</a></li>'
           '<li><a href="bodrum-hurda-fiyatlari/">Bodrum Hurda Fiyatları</a></li>'
@@ -771,7 +788,10 @@ def main():
     # tekrar eden title/desc
     t = [re.search(r"<title>(.*?)</title>", v).group(1) for k, v in dosyalar.items()]
     if len(set(t)) != len(t): h.append("tekrar eden title")
-    stil_js_kopyala()
+    for k, v in dosyalar.items():
+        d = html.unescape(re.search(r'<meta name="description" content="(.*?)">', v).group(1))
+        if len(d) > 160 or "?" in d: h.append(f"{k}: description {len(d)} karakter / soru işareti")
+    stil_js_kopyala(dosyalar["index.html"])
     h += link_denetle(dosyalar)
     if h: print("\n".join(h[:40])); sys.exit(1)
     for yol, icerik in dosyalar.items():
